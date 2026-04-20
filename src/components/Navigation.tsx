@@ -1,15 +1,14 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Moon, Sun, Terminal } from 'lucide-react';
+import { Menu, X, Moon, Sun, ArrowUpRight } from 'lucide-react';
 
 const navLinks = [
-  { href: '#about', label: 'About', id: 'about' },
-  { href: '#skills', label: 'Skills', id: 'skills' },
-  { href: '#projects', label: 'Projects', id: 'projects' },
-  { href: '#platforms', label: 'Branding', id: 'platforms' },
-  { href: '#education', label: 'Education', id: 'education' },
-  { href: '#organization', label: 'LWMHR', id: 'organization' },
-  { href: '#contact', label: 'Contact', id: 'contact' },
+  { href: '#about', label: 'About', id: 'about', num: '01' },
+  { href: '#skills', label: 'Skills', id: 'skills', num: '02' },
+  { href: '#projects', label: 'Work', id: 'projects', num: '03' },
+  { href: '#platforms', label: 'Stack', id: 'platforms', num: '04' },
+  { href: '#education', label: 'Path', id: 'education', num: '05' },
+  { href: '#contact', label: 'Contact', id: 'contact', num: '06' },
 ];
 
 export const Navigation = () => {
@@ -19,115 +18,114 @@ export const Navigation = () => {
   const [activeSection, setActiveSection] = useState('');
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    const onScroll = () => setIsScrolled(window.scrollY > 30);
+    window.addEventListener('scroll', onScroll);
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Intersection Observer for active section highlighting
   useEffect(() => {
     const observers: IntersectionObserver[] = [];
-    
     navLinks.forEach((link) => {
       const el = document.getElementById(link.id);
       if (!el) return;
-      
       const observer = new IntersectionObserver(
-        ([entry]) => {
-          if (entry.isIntersecting) {
-            setActiveSection(link.id);
-          }
-        },
+        ([entry]) => entry.isIntersecting && setActiveSection(link.id),
         { rootMargin: '-30% 0px -60% 0px', threshold: 0 }
       );
       observer.observe(el);
       observers.push(observer);
     });
-
     return () => observers.forEach((o) => o.disconnect());
   }, []);
 
   useEffect(() => {
-    if (isDarkMode) {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
+    document.documentElement.classList.toggle('dark', isDarkMode);
   }, [isDarkMode]);
-
-  const toggleTheme = () => setIsDarkMode(!isDarkMode);
 
   return (
     <motion.header
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      transition={{ duration: 0.5, ease: 'easeOut' }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-background/80 backdrop-blur-xl border-b border-border shadow-lg shadow-background/20' : 'bg-transparent'
+      transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        isScrolled
+          ? 'bg-background/70 backdrop-blur-2xl border-b border-border/60'
+          : 'bg-transparent'
       }`}
     >
       <nav className="section-container">
-        <div className="flex items-center justify-between h-16 md:h-18">
-          {/* Brand */}
-          <a href="#" className="flex items-center gap-2 group">
-            <div className="p-1.5 rounded-lg bg-gradient-primary">
-              <Terminal size={16} className="text-primary-foreground" />
+        <div className="flex items-center justify-between h-20">
+          {/* Brand mark */}
+          <a href="#" className="group flex items-center gap-3">
+            <div className="relative">
+              <div className="w-9 h-9 rounded-full bg-gradient-primary flex items-center justify-center font-display text-primary-foreground text-base">
+                M
+              </div>
+              <div className="absolute -inset-1 rounded-full bg-gradient-primary opacity-30 blur group-hover:opacity-60 transition-opacity" />
             </div>
-            <span className="font-mono text-sm font-semibold text-gradient-primary group-hover:opacity-80 transition-opacity">
-              @CodeWithRafsun
-            </span>
+            <div className="hidden sm:flex flex-col leading-tight">
+              <span className="font-display text-base text-foreground">Rafsun</span>
+              <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">@codewithrafsun</span>
+            </div>
           </a>
 
-          {/* Desktop Navigation */}
-          <ul className="hidden md:flex items-center gap-1">
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className={`relative px-3 py-2 text-sm font-medium rounded-lg transition-all duration-300 ${
-                    activeSection === link.id
-                      ? 'text-primary'
-                      : 'text-muted-foreground hover:text-foreground'
-                  }`}
-                >
-                  {link.label}
-                  {activeSection === link.id && (
-                    <motion.div
-                      layoutId="activeNav"
-                      className="absolute inset-0 rounded-lg bg-primary/10 border border-primary/20"
-                      transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                    />
-                  )}
-                </a>
-              </li>
-            ))}
+          {/* Desktop */}
+          <ul className="hidden lg:flex items-center gap-1 p-1 rounded-full border border-border/60 bg-card/40 backdrop-blur-xl">
+            {navLinks.map((link) => {
+              const active = activeSection === link.id;
+              return (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    className={`relative px-4 py-2 rounded-full text-sm font-medium transition-colors duration-300 flex items-center gap-2 ${
+                      active ? 'text-primary-foreground' : 'text-muted-foreground hover:text-foreground'
+                    }`}
+                  >
+                    {active && (
+                      <motion.span
+                        layoutId="active-pill"
+                        className="absolute inset-0 rounded-full bg-gradient-primary"
+                        transition={{ type: 'spring', stiffness: 320, damping: 30 }}
+                      />
+                    )}
+                    <span className="relative font-mono text-[10px] opacity-60">{link.num}</span>
+                    <span className="relative">{link.label}</span>
+                  </a>
+                </li>
+              );
+            })}
           </ul>
 
-          {/* Theme Toggle & Mobile Menu */}
+          {/* Right cluster */}
           <div className="flex items-center gap-2">
             <motion.button
-              onClick={toggleTheme}
-              className="p-2 rounded-lg bg-card/80 border border-border hover:border-primary/50 transition-all"
+              onClick={() => setIsDarkMode((v) => !v)}
+              className="p-2.5 rounded-full border border-border/60 bg-card/40 backdrop-blur-xl hover:border-primary/40 transition-all"
               aria-label="Toggle theme"
               whileTap={{ scale: 0.9, rotate: 180 }}
             >
-              {isDarkMode ? <Sun size={16} className="text-foreground" /> : <Moon size={16} className="text-foreground" />}
+              {isDarkMode ? <Sun size={15} /> : <Moon size={15} />}
             </motion.button>
 
+            <a
+              href="#contact"
+              className="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-foreground text-background text-sm font-medium hover:opacity-90 transition-opacity"
+            >
+              Hire
+              <ArrowUpRight size={14} />
+            </a>
+
             <button
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-2 text-foreground"
+              onClick={() => setIsMobileMenuOpen((v) => !v)}
+              className="lg:hidden p-2.5 rounded-full border border-border/60 bg-card/40 backdrop-blur-xl"
               aria-label="Toggle menu"
             >
-              {isMobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
+              {isMobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
             </button>
           </div>
         </div>
       </nav>
 
-      {/* Mobile Menu */}
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
@@ -135,24 +133,29 @@ export const Navigation = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden bg-card/95 backdrop-blur-xl border-b border-border"
+            className="lg:hidden bg-background/95 backdrop-blur-2xl border-t border-border/60"
           >
-            <ul className="section-container py-4 space-y-1">
-              {navLinks.map((link) => (
-                <li key={link.href}>
-                  <a
-                    href={link.href}
-                    onClick={() => setIsMobileMenuOpen(false)}
-                    className={`block px-4 py-2.5 rounded-lg text-sm font-medium transition-all ${
-                      activeSection === link.id
-                        ? 'text-primary bg-primary/10'
-                        : 'text-muted-foreground hover:text-foreground hover:bg-muted/50'
-                    }`}
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
+            <ul className="section-container py-6 space-y-1">
+              {navLinks.map((link) => {
+                const active = activeSection === link.id;
+                return (
+                  <li key={link.href}>
+                    <a
+                      href={link.href}
+                      onClick={() => setIsMobileMenuOpen(false)}
+                      className={`flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium transition-all ${
+                        active ? 'bg-gradient-primary text-primary-foreground' : 'text-foreground hover:bg-muted/40'
+                      }`}
+                    >
+                      <span className="flex items-center gap-3">
+                        <span className="font-mono text-xs opacity-60">{link.num}</span>
+                        {link.label}
+                      </span>
+                      <ArrowUpRight size={16} className="opacity-60" />
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </motion.div>
         )}

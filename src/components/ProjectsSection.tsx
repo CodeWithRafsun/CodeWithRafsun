@@ -1,249 +1,141 @@
-import { motion, AnimatePresence } from 'framer-motion';
-import { useInView } from 'framer-motion';
-import { useRef, useState } from 'react';
-import { ExternalLink, Github, Terminal, Layers, Bot, Wrench, Globe, Cpu, ChevronLeft, ChevronRight } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { ArrowUpRight, Github } from 'lucide-react';
+import { SectionHeader } from './SectionHeader';
 
 interface Project {
+  no: string;
   title: string;
   description: string;
   url: string;
   isGithub: boolean;
-  icon: React.ElementType;
   tags: string[];
+  year: string;
   featured?: boolean;
 }
 
 const projects: Project[] = [
   {
+    no: '01',
     title: 'Termux Tutorial',
     description: 'Educational platform focused on Termux and developer learning with comprehensive guides.',
     url: 'https://termux-tutorial-by-mahedi-hasan-raf.vercel.app',
     isGithub: false,
-    icon: Terminal,
     tags: ['Education', 'Web App', 'React'],
+    year: '2025',
     featured: true,
   },
   {
+    no: '02',
     title: 'Tools-Com',
     description: 'Web-based utility and developer tools platform for everyday productivity.',
     url: 'https://tools-com.vercel.app',
     isGithub: false,
-    icon: Wrench,
-    tags: ['Utilities', 'Developer Tools', 'Web'],
+    tags: ['Utilities', 'Developer Tools'],
+    year: '2025',
     featured: true,
   },
   {
-    title: 'LWMHR ChatBot CLI',
-    description: 'CLI-based chatbot project for interactive learning and automation.',
-    url: 'https://github.com/CodeWithRafsun/lwmhrChatBot-cli',
-    isGithub: true,
-    icon: Bot,
-    tags: ['CLI', 'Chatbot', 'Node.js'],
-  },
-  {
-    title: 'TermPassX',
-    description: 'CLI-based security and utility tool for terminal enthusiasts.',
-    url: 'https://github.com/CodeWithRafsun/TermPassX',
-    isGithub: true,
-    icon: Layers,
-    tags: ['Security', 'CLI Tool', 'Bash'],
-  },
-  {
-    title: 'mahedihasanrafsun.info',
-    description: 'Personal web-based portfolio and information project.',
-    url: 'https://github.com/CodeWithRafsun/mahedihasanrafsun.info.git',
-    isGithub: true,
-    icon: Globe,
-    tags: ['Portfolio', 'Web', 'React'],
-  },
-  {
+    no: '03',
     title: 'AI Powered Project',
-    description: 'AI-powered web application built using modern AI tools and automation.',
+    description: 'AI-powered web application built using modern AI tools and automation pipelines.',
     url: 'https://codewithrafsun.lovable.app',
     isGithub: false,
-    icon: Cpu,
     tags: ['AI', 'Lovable', 'Automation'],
+    year: '2025',
     featured: true,
+  },
+  {
+    no: '04',
+    title: 'LWMHR ChatBot CLI',
+    description: 'CLI-based chatbot for interactive learning and command-line automation.',
+    url: 'https://github.com/CodeWithRafsun/lwmhrChatBot-cli',
+    isGithub: true,
+    tags: ['CLI', 'Chatbot', 'Node.js'],
+    year: '2025',
+  },
+  {
+    no: '05',
+    title: 'TermPassX',
+    description: 'CLI-based security and password utility for terminal enthusiasts.',
+    url: 'https://github.com/CodeWithRafsun/TermPassX',
+    isGithub: true,
+    tags: ['Security', 'CLI Tool', 'Bash'],
+    year: '2025',
+  },
+  {
+    no: '06',
+    title: 'mahedihasanrafsun.info',
+    description: 'Personal web-based information project and portfolio archive.',
+    url: 'https://github.com/CodeWithRafsun/mahedihasanrafsun.info.git',
+    isGithub: true,
+    tags: ['Portfolio', 'Web', 'React'],
+    year: '2024',
   },
 ];
 
 export const ProjectsSection = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const projectsPerSlide = 3;
-  const totalSlides = Math.ceil(projects.length / projectsPerSlide);
-
-  const nextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % totalSlides);
-  };
-
-  const prevSlide = () => {
-    setCurrentSlide((prev) => (prev - 1 + totalSlides) % totalSlides);
-  };
-
-  const currentProjects = projects.slice(
-    currentSlide * projectsPerSlide,
-    (currentSlide + 1) * projectsPerSlide
-  );
-
   return (
     <section id="projects" className="section-padding relative overflow-hidden">
-      {/* Background effects */}
-      <motion.div 
-        className="absolute top-1/2 right-0 w-[600px] h-[600px] rounded-full blur-[150px] opacity-15"
-        style={{ background: 'linear-gradient(135deg, hsl(220 90% 60% / 0.4) 0%, hsl(320 80% 55% / 0.4) 100%)' }}
-        animate={{ scale: [1, 1.1, 1], x: [0, 30, 0] }}
-        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
-      />
-      
-      <div className="section-container relative" ref={ref}>
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-        >
-          {/* Section Header */}
-          <div className="mb-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
-            <div>
-              <motion.span 
-                className="inline-flex items-center gap-2 font-mono text-sm text-secondary mb-4 px-4 py-2 rounded-full bg-secondary/10 border border-secondary/20"
-                initial={{ opacity: 0, y: 20 }}
-                animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ delay: 0.2 }}
-              >
-                <Layers size={14} />
-                // Projects
-              </motion.span>
-              <h2 className="text-3xl md:text-5xl font-bold mb-4">
-                <span className="text-foreground">Featured </span>
-                <span className="text-gradient-primary">Work</span>
-              </h2>
-              <p className="text-muted-foreground max-w-2xl text-lg">
-                A collection of tools, platforms, and CLI utilities I've built with passion.
-              </p>
-            </div>
+      <div className="section-container relative">
+        <SectionHeader
+          number="03"
+          kicker="Selected Work"
+          title={<>Projects, tools, <span className="italic font-light text-gradient-primary">artifacts.</span></>}
+          description="A working portfolio of platforms, CLI utilities, and AI experiments — built to learn, ship, and prove."
+        />
 
-            {/* Slider Navigation */}
-            <div className="flex items-center gap-3">
-              <button
-                onClick={prevSlide}
-                className="p-3 rounded-xl bg-card border border-border hover:border-primary/50 hover:bg-primary/10 transition-all duration-300"
-                aria-label="Previous projects"
-              >
-                <ChevronLeft size={20} className="text-foreground" />
-              </button>
-              <span className="text-sm text-muted-foreground font-mono">
-                {currentSlide + 1} / {totalSlides}
-              </span>
-              <button
-                onClick={nextSlide}
-                className="p-3 rounded-xl bg-card border border-border hover:border-primary/50 hover:bg-primary/10 transition-all duration-300"
-                aria-label="Next projects"
-              >
-                <ChevronRight size={20} className="text-foreground" />
-              </button>
-            </div>
-          </div>
-
-          {/* Projects Grid with Slide Animation */}
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={currentSlide}
-              initial={{ opacity: 0, x: 50 }}
-              animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: -50 }}
-              transition={{ duration: 0.4 }}
-              className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+        {/* Editorial list */}
+        <div className="border-t border-border">
+          {projects.map((p, i) => (
+            <motion.a
+              key={p.no}
+              href={p.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-80px' }}
+              transition={{ duration: 0.5, delay: i * 0.05 }}
+              className="group relative grid grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 border-b border-border hover:bg-muted/20 transition-colors"
             >
-              {currentProjects.map((project, index) => (
-                <motion.a
-                  key={project.title}
-                  href={project.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  initial={{ opacity: 0, y: 30 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className={`group relative bg-card rounded-2xl p-6 border transition-all duration-500 hover-glow card-glow overflow-hidden ${
-                    project.featured 
-                      ? 'border-primary/30 hover:border-primary/50' 
-                      : 'border-border hover:border-secondary/50'
-                  }`}
-                  whileHover={{ y: -5 }}
-                >
-                  {/* Featured badge */}
-                  {project.featured && (
-                    <div className="absolute top-4 right-4">
-                      <span className="px-2 py-1 text-xs font-mono rounded-full bg-gradient-primary text-primary-foreground">
-                        Featured
-                      </span>
-                    </div>
+              {/* hover gradient bar */}
+              <span className="absolute left-0 top-0 h-full w-[2px] bg-gradient-primary scale-y-0 group-hover:scale-y-100 origin-top transition-transform duration-500" />
+
+              <div className="col-span-2 md:col-span-1">
+                <span className="font-mono text-xs text-muted-foreground">{p.no}</span>
+              </div>
+
+              <div className="col-span-10 md:col-span-5">
+                <h3 className="font-display text-2xl md:text-4xl text-foreground group-hover:text-gradient-primary transition-all leading-tight">
+                  {p.title}
+                </h3>
+                {p.featured && (
+                  <span className="inline-block mt-2 font-mono text-[10px] tracking-[0.2em] text-primary uppercase">★ featured</span>
+                )}
+              </div>
+
+              <div className="col-span-12 md:col-span-4">
+                <p className="text-sm text-muted-foreground leading-relaxed text-pretty mb-3">{p.description}</p>
+                <div className="flex flex-wrap gap-2">
+                  {p.tags.map((t) => (
+                    <span key={t} className="font-mono text-[10px] tracking-wider uppercase px-2 py-1 rounded-full border border-border text-muted-foreground">{t}</span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="col-span-12 md:col-span-2 flex md:flex-col md:items-end justify-between md:justify-center gap-3">
+                <span className="font-mono text-xs text-muted-foreground">{p.year}</span>
+                <div className="p-2.5 rounded-full border border-border group-hover:bg-gradient-primary group-hover:border-transparent transition-all">
+                  {p.isGithub ? (
+                    <Github size={14} className="text-foreground group-hover:text-primary-foreground transition-colors" />
+                  ) : (
+                    <ArrowUpRight size={14} className="text-foreground group-hover:text-primary-foreground group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                   )}
-                  
-                  {/* Gradient line on hover */}
-                  <div className="absolute top-0 left-0 right-0 h-px bg-gradient-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                  
-                  {/* Icon & Title Row */}
-                  <div className="flex items-start justify-between mb-4">
-                    <motion.div 
-                      className="p-3 rounded-xl bg-muted border border-border group-hover:border-primary/30 group-hover:bg-gradient-glow transition-all duration-300"
-                      whileHover={{ rotate: 5, scale: 1.05 }}
-                    >
-                      <project.icon size={22} className="text-primary" />
-                    </motion.div>
-                    <motion.div 
-                      className="opacity-0 group-hover:opacity-100 transition-all duration-300 p-2 rounded-lg bg-muted"
-                      whileHover={{ scale: 1.1 }}
-                    >
-                      {project.isGithub ? (
-                        <Github size={16} className="text-muted-foreground" />
-                      ) : (
-                        <ExternalLink size={16} className="text-muted-foreground" />
-                      )}
-                    </motion.div>
-                  </div>
-
-                  {/* Content */}
-                  <h3 className="font-semibold text-lg text-foreground mb-2 group-hover:text-gradient-primary transition-all duration-300">
-                    {project.title}
-                  </h3>
-                  <p className="text-sm text-muted-foreground mb-5 line-clamp-2 leading-relaxed">
-                    {project.description}
-                  </p>
-
-                  {/* Tags */}
-                  <div className="flex flex-wrap gap-2">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="text-xs font-mono px-3 py-1.5 rounded-full bg-muted text-muted-foreground border border-border group-hover:border-primary/20 group-hover:text-foreground transition-all duration-300"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </motion.a>
-              ))}
-            </motion.div>
-          </AnimatePresence>
-
-          {/* Slide Indicators */}
-          <div className="flex justify-center gap-2 mt-8">
-            {Array.from({ length: totalSlides }).map((_, index) => (
-              <button
-                key={index}
-                onClick={() => setCurrentSlide(index)}
-                className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                  index === currentSlide 
-                    ? 'w-8 bg-gradient-primary' 
-                    : 'bg-muted-foreground/30 hover:bg-muted-foreground/50'
-                }`}
-                aria-label={`Go to slide ${index + 1}`}
-              />
-            ))}
-          </div>
-        </motion.div>
+                </div>
+              </div>
+            </motion.a>
+          ))}
+        </div>
       </div>
     </section>
   );

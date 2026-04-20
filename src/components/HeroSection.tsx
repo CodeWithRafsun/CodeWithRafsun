@@ -1,168 +1,160 @@
-import { useState, useEffect, useCallback } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { ArrowDown, ArrowUpRight, Sparkles } from 'lucide-react';
+import { ParticleField } from './ParticleField';
+import { useEffect, useState } from 'react';
 
-// Tech-themed images for the hero slider
-const heroImages = [
-  {
-    url: 'https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1920&q=80',
-    alt: 'Code on screen'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1920&q=80',
-    alt: 'AI and Machine Learning'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1920&q=80',
-    alt: 'Cybersecurity Matrix'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=80',
-    alt: 'Circuit Board Technology'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=1920&q=80',
-    alt: 'Terminal Command Line'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920&q=80',
-    alt: 'Data Center Networks'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80',
-    alt: 'Global Data Networks'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920&q=80',
-    alt: 'Cybersecurity Lock'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1920&q=80',
-    alt: 'AI Robot Face'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=1920&q=80',
-    alt: 'Code Development'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=1920&q=80',
-    alt: 'Automation and Robotics'
-  },
-  {
-    url: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1920&q=80',
-    alt: 'Network Infrastructure'
-  },
-];
+const roles = ['Web Developer', 'AI Tool Builder', 'Prompt Engineer', 'Cybersecurity Enthusiast'];
 
 export const HeroSection = () => {
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
-
-  const nextSlide = useCallback(() => {
-    setCurrentIndex((prev) => (prev + 1) % heroImages.length);
-  }, []);
-
-  const prevSlide = useCallback(() => {
-    setCurrentIndex((prev) => (prev - 1 + heroImages.length) % heroImages.length);
-  }, []);
+  const [roleIdx, setRoleIdx] = useState(0);
 
   useEffect(() => {
-    if (isPaused) return;
-    const interval = setInterval(nextSlide, 5000);
-    return () => clearInterval(interval);
-  }, [isPaused, nextSlide]);
+    const id = setInterval(() => setRoleIdx((i) => (i + 1) % roles.length), 2600);
+    return () => clearInterval(id);
+  }, []);
 
   return (
-    <section 
-      className="relative h-screen w-full overflow-hidden"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-    >
-      {/* Image Slider */}
-      <AnimatePresence mode="wait">
-        <motion.div
-          key={currentIndex}
-          initial={{ opacity: 0, scale: 1.1 }}
-          animate={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0, scale: 0.95 }}
-          transition={{ duration: 0.8, ease: "easeInOut" }}
-          className="absolute inset-0"
-        >
-          <img
-            src={heroImages[currentIndex].url}
-            alt={heroImages[currentIndex].alt}
-            className="w-full h-full object-cover"
-          />
-          {/* Dark overlay for consistency */}
-          <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/40 to-background/80" />
-          <div className="absolute inset-0 bg-gradient-to-r from-background/50 via-transparent to-background/50" />
-        </motion.div>
-      </AnimatePresence>
+    <section className="relative min-h-screen w-full overflow-hidden flex items-center noise">
+      {/* 3D particle background */}
+      <ParticleField />
 
-      {/* Animated gradient overlay */}
-      <motion.div 
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          background: 'linear-gradient(135deg, hsl(220 90% 60% / 0.1) 0%, transparent 50%, hsl(320 80% 55% / 0.1) 100%)'
-        }}
-        animate={{ opacity: [0.3, 0.5, 0.3] }}
-        transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+      {/* Gradient backdrop */}
+      <div className="absolute inset-0 -z-20 bg-gradient-to-b from-background via-background to-background/95" />
+      <div className="absolute inset-0 -z-10 bg-grid opacity-30 pointer-events-none" />
+
+      {/* Ambient glows */}
+      <motion.div
+        className="absolute top-1/3 -left-32 w-[500px] h-[500px] rounded-full blur-[160px] -z-10"
+        style={{ background: 'hsl(var(--primary) / 0.25)' }}
+        animate={{ x: [0, 30, 0], y: [0, -20, 0] }}
+        transition={{ duration: 14, repeat: Infinity, ease: 'easeInOut' }}
+      />
+      <motion.div
+        className="absolute bottom-1/4 -right-32 w-[600px] h-[600px] rounded-full blur-[180px] -z-10"
+        style={{ background: 'hsl(var(--secondary) / 0.22)' }}
+        animate={{ x: [0, -30, 0], y: [0, 20, 0] }}
+        transition={{ duration: 16, repeat: Infinity, ease: 'easeInOut' }}
       />
 
-      {/* Navigation Arrows */}
-      <button
-        onClick={prevSlide}
-        className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-card/80 backdrop-blur-sm border border-border hover:bg-primary/20 hover:border-primary/50 transition-all duration-300 group"
-        aria-label="Previous slide"
-      >
-        <ChevronLeft size={24} className="text-foreground group-hover:text-primary transition-colors" />
-      </button>
-      <button
-        onClick={nextSlide}
-        className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-card/80 backdrop-blur-sm border border-border hover:bg-primary/20 hover:border-primary/50 transition-all duration-300 group"
-        aria-label="Next slide"
-      >
-        <ChevronRight size={24} className="text-foreground group-hover:text-primary transition-colors" />
-      </button>
-
-      {/* Slide Indicators */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-2">
-        {heroImages.map((_, index) => (
-          <button
-            key={index}
-            onClick={() => setCurrentIndex(index)}
-            className={`w-2 h-2 rounded-full transition-all duration-300 ${
-              index === currentIndex 
-                ? 'w-8 bg-gradient-primary' 
-                : 'bg-foreground/30 hover:bg-foreground/50'
-            }`}
-            aria-label={`Go to slide ${index + 1}`}
-          />
-        ))}
-      </div>
-
-      {/* Scroll indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1 }}
-        className="absolute bottom-24 left-1/2 -translate-x-1/2 z-20"
-      >
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-          className="flex flex-col items-center gap-2"
-        >
-          <span className="text-xs text-foreground/60 font-mono">Scroll</span>
-          <div className="w-5 h-8 border-2 border-foreground/30 rounded-full flex justify-center pt-1">
+      <div className="section-container relative w-full pt-28 pb-20">
+        <div className="grid lg:grid-cols-12 gap-10 items-center">
+          {/* Left: editorial type */}
+          <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-8"
+          >
             <motion.div
-              animate={{ y: [0, 10, 0] }}
-              transition={{ duration: 2, repeat: Infinity }}
-              className="w-1 h-2 bg-primary rounded-full"
-            />
-          </div>
-        </motion.div>
-      </motion.div>
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2 }}
+              className="flex items-center gap-3 mb-8"
+            >
+              <span className="magnetic-pill">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
+                </span>
+                Available for collaboration
+              </span>
+              <span className="kicker hidden md:inline">— Bangladesh / Remote</span>
+            </motion.div>
+
+            <h1 className="font-display display-xl text-[clamp(3rem,9vw,8.5rem)] text-foreground mb-6">
+              <span className="block">Mahedi</span>
+              <span className="block italic font-light text-gradient-primary">Hasan Rafsun</span>
+            </h1>
+
+            <div className="flex flex-wrap items-center gap-3 mb-10 text-lg md:text-xl">
+              <span className="text-muted-foreground">A</span>
+              <div className="relative h-8 overflow-hidden inline-flex items-center">
+                {roles.map((r, i) => (
+                  <motion.span
+                    key={r}
+                    className="absolute font-mono text-foreground"
+                    initial={{ y: 30, opacity: 0 }}
+                    animate={i === roleIdx ? { y: 0, opacity: 1 } : { y: -30, opacity: 0 }}
+                    transition={{ duration: 0.5, ease: 'easeOut' }}
+                  >
+                    {r}
+                  </motion.span>
+                ))}
+                <span className="invisible font-mono">Cybersecurity Enthusiast</span>
+              </div>
+              <span className="text-muted-foreground">building the future, one commit at a time.</span>
+            </div>
+
+            <motion.p
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.5 }}
+              className="max-w-2xl text-base md:text-lg text-muted-foreground/90 leading-relaxed mb-10 text-pretty"
+            >
+              I design and ship AI-powered tools, automation systems, and modern web apps —
+              focused on craft, performance, and a long view toward Machine Learning mastery.
+            </motion.p>
+
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.7 }}
+              className="flex flex-wrap items-center gap-4"
+            >
+              <a
+                href="#projects"
+                className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-primary text-primary-foreground font-medium text-sm transition-all hover:shadow-[0_15px_50px_-10px_hsl(var(--primary)/0.6)]"
+              >
+                <Sparkles size={16} />
+                View Selected Work
+                <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              </a>
+              <a
+                href="#contact"
+                className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-border bg-card/40 backdrop-blur-md text-foreground font-medium text-sm hover:border-primary/40 transition-all"
+              >
+                Start a conversation
+                <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              </a>
+            </motion.div>
+          </motion.div>
+
+          {/* Right: editorial meta column */}
+          <motion.div
+            initial={{ opacity: 0, x: 40 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.9, delay: 0.4 }}
+            className="lg:col-span-4 space-y-6"
+          >
+            <div className="editorial-card p-6">
+              <div className="kicker mb-3">Issue 01 — 2026</div>
+              <p className="font-display text-2xl leading-snug text-foreground mb-3">
+                "Discipline. Consistency. <em className="text-gradient-primary">Skill-first.</em>"
+              </p>
+              <p className="text-sm text-muted-foreground">A working manifesto for serious craft.</p>
+            </div>
+
+            <div className="grid grid-cols-3 gap-3">
+              {[
+                { k: '6+', l: 'Projects' },
+                { k: '13+', l: 'Platforms' },
+                { k: '∞', l: 'Curiosity' },
+              ].map((s) => (
+                <div key={s.l} className="editorial-card p-4 text-center">
+                  <div className="font-display text-3xl text-gradient-primary">{s.k}</div>
+                  <div className="kicker mt-1 text-[10px]">{s.l}</div>
+                </div>
+              ))}
+            </div>
+
+            <div className="flex items-center gap-3 text-xs font-mono text-muted-foreground">
+              <div className="h-px flex-1 shimmer-line" />
+              <span>SCROLL</span>
+              <ArrowDown size={12} className="animate-bounce" />
+            </div>
+          </motion.div>
+        </div>
+      </div>
     </section>
   );
 };
