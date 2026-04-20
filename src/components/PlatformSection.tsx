@@ -1,13 +1,7 @@
 import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
-import { useRef } from 'react';
-import { Briefcase } from 'lucide-react';
+import { SectionHeader } from './SectionHeader';
 
-interface Platform {
-  name: string;
-  logo: string;
-  url: string;
-}
+interface Platform { name: string; logo: string; url: string; }
 
 const platforms: Platform[] = [
   { name: 'Fiverr', logo: 'https://cdn.simpleicons.org/fiverr/1DBF73', url: 'https://fiverr.com' },
@@ -19,89 +13,52 @@ const platforms: Platform[] = [
   { name: 'GitHub', logo: 'https://cdn.simpleicons.org/github/white', url: 'https://github.com/CodeWithRafsun' },
   { name: 'GitLab', logo: 'https://cdn.simpleicons.org/gitlab/FC6D26', url: 'https://gitlab.com' },
   { name: 'Bitbucket', logo: 'https://cdn.simpleicons.org/bitbucket/0052CC', url: 'https://bitbucket.org' },
-  { name: 'Lovable AI', logo: 'https://lovable.dev/favicon.ico', url: 'https://lovable.dev' },
-  { name: 'Google Colab', logo: 'https://cdn.simpleicons.org/googlecolab/F9AB00', url: 'https://colab.research.google.com' },
-  { name: 'Kali Linux', logo: 'https://cdn.simpleicons.org/kalilinux/557C94', url: 'https://kali.org' },
+  { name: 'Lovable', logo: 'https://lovable.dev/favicon.ico', url: 'https://lovable.dev' },
+  { name: 'Colab', logo: 'https://cdn.simpleicons.org/googlecolab/F9AB00', url: 'https://colab.research.google.com' },
+  { name: 'Kali', logo: 'https://cdn.simpleicons.org/kalilinux/557C94', url: 'https://kali.org' },
   { name: 'Ubuntu', logo: 'https://cdn.simpleicons.org/ubuntu/E95420', url: 'https://ubuntu.com' },
 ];
 
-// Duplicate for seamless loop
-const marqueeItems = [...platforms, ...platforms];
+const items = [...platforms, ...platforms];
 
-const PlatformCard = ({ platform }: { platform: Platform }) => (
-  <a
-    href={platform.url}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="group relative flex-shrink-0 flex items-center gap-3 px-5 py-3 rounded-xl bg-card border border-border hover:border-primary/50 transition-all duration-300"
-  >
-    <img
-      src={platform.logo}
-      alt={platform.name}
-      className="w-7 h-7 object-contain grayscale group-hover:grayscale-0 transition-all duration-300"
-      onError={(e) => {
-        (e.target as HTMLImageElement).style.display = 'none';
-      }}
-    />
-    <span className="text-sm font-medium text-muted-foreground group-hover:text-foreground transition-colors whitespace-nowrap">
-      {platform.name}
-    </span>
+const Pill = ({ p }: { p: Platform }) => (
+  <a href={p.url} target="_blank" rel="noopener noreferrer"
+    className="group flex-shrink-0 flex items-center gap-3 px-6 py-3 rounded-full border border-border bg-card/40 backdrop-blur-md hover:border-primary/40 hover:bg-card transition-all">
+    <img src={p.logo} alt={p.name} className="w-5 h-5 object-contain grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all"
+      onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />
+    <span className="font-mono text-sm text-muted-foreground group-hover:text-foreground transition-colors whitespace-nowrap uppercase tracking-wider">{p.name}</span>
   </a>
 );
 
 export const PlatformSection = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
-
   return (
     <section id="platforms" className="section-padding relative overflow-hidden">
-      <div className="section-container relative" ref={ref}>
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-        >
-          {/* Section Header */}
-          <div className="mb-12 text-center">
-            <motion.span
-              className="inline-flex items-center gap-2 font-mono text-sm text-primary mb-4 px-4 py-2 rounded-full bg-primary/10 border border-primary/20"
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={isInView ? { opacity: 1, scale: 1 } : {}}
-              transition={{ delay: 0.2 }}
-            >
-              <Briefcase size={14} />
-              // Platforms
-            </motion.span>
-            <h2 className="text-3xl md:text-5xl font-bold mb-4">
-              <span className="text-foreground">Work & </span>
-              <span className="text-gradient-primary">Branding</span>
-            </h2>
-            <p className="text-muted-foreground text-lg max-w-xl mx-auto">
-              Platforms and tools I actively use and work with
-            </p>
-          </div>
-        </motion.div>
+      <div className="section-container">
+        <SectionHeader
+          number="04"
+          kicker="The Stack"
+          title={<>Platforms & tools <span className="italic font-light text-gradient-primary">in active rotation.</span></>}
+          description="The shops, services, and surfaces I work across — from freelance markets to ML notebooks."
+          align="center"
+        />
       </div>
 
-      {/* Right-to-left marquee scroll */}
+      {/* Marquee */}
       <div className="relative w-full overflow-hidden">
-        {/* Fade edges */}
-        <div className="absolute left-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-r from-background to-transparent pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-l from-background to-transparent pointer-events-none" />
+        <div className="absolute left-0 top-0 bottom-0 w-32 z-10 bg-gradient-to-r from-background to-transparent pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-32 z-10 bg-gradient-to-l from-background to-transparent pointer-events-none" />
 
-        {/* Row 1 - scroll right to left */}
-        <div className="flex gap-4 py-3 animate-marquee-rtl hover:[animation-play-state:paused]">
-          {marqueeItems.map((platform, i) => (
-            <PlatformCard key={`r1-${platform.name}-${i}`} platform={platform} />
-          ))}
-        </div>
-
-        {/* Row 2 - scroll left to right (reverse) */}
-        <div className="flex gap-4 py-3 animate-marquee-ltr hover:[animation-play-state:paused]">
-          {[...marqueeItems].reverse().map((platform, i) => (
-            <PlatformCard key={`r2-${platform.name}-${i}`} platform={platform} />
-          ))}
-        </div>
+        <motion.div
+          initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }}
+          className="space-y-5"
+        >
+          <div className="flex gap-4 animate-marquee-rtl hover:[animation-play-state:paused] py-2">
+            {items.map((p, i) => <Pill key={`r1-${p.name}-${i}`} p={p} />)}
+          </div>
+          <div className="flex gap-4 animate-marquee-ltr hover:[animation-play-state:paused] py-2">
+            {[...items].reverse().map((p, i) => <Pill key={`r2-${p.name}-${i}`} p={p} />)}
+          </div>
+        </motion.div>
       </div>
     </section>
   );

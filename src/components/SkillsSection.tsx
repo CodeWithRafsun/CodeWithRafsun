@@ -1,162 +1,99 @@
-import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
+import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Code, Layers, Brain, MessageSquare, Globe, Sparkles } from 'lucide-react';
+import { SectionHeader } from './SectionHeader';
 
-interface Skill {
-  name: string;
-  level: number;
-}
-
-interface SkillCategory {
-  title: string;
-  icon: React.ElementType;
-  skills: Skill[];
-  accentColor: string;
-}
-
-const skillCategories: SkillCategory[] = [
+const groups = [
   {
-    title: 'Technical Skills',
-    icon: Code,
-    skills: [
-      { name: 'Web Development (Frontend & Backend)', level: 85 },
-      { name: 'AI Tool Integration', level: 80 },
-      { name: 'API Handling', level: 75 },
+    label: 'Engineering',
+    items: [
+      { name: 'Web Development', level: 85 },
+      { name: 'TypeScript / React', level: 88 },
+      { name: 'API Design', level: 78 },
       { name: 'Supabase / Firebase', level: 80 },
-      { name: 'Automation Systems', level: 75 },
-      { name: 'Cybersecurity Fundamentals', level: 70 },
+      { name: 'Git & Version Control', level: 88 },
+    ],
+  },
+  {
+    label: 'AI & Automation',
+    items: [
+      { name: 'Prompt Engineering', level: 92 },
+      { name: 'AI Tool Integration', level: 82 },
+      { name: 'Automation Systems', level: 78 },
+      { name: 'Lovable / LLM Workflows', level: 80 },
+    ],
+  },
+  {
+    label: 'Security & Systems',
+    items: [
+      { name: 'Cybersecurity Fundamentals', level: 72 },
       { name: 'Linux (Kali, Ubuntu)', level: 75 },
-      { name: 'Git & Version Control', level: 85 },
-      { name: 'Prompt Engineering', level: 90 },
+      { name: 'CLI Tooling', level: 80 },
+      { name: 'Bash / Shell Scripting', level: 70 },
     ],
-    accentColor: 'primary',
-  },
-  {
-    title: 'Soft Skills',
-    icon: Brain,
-    skills: [
-      { name: 'Problem Solving', level: 90 },
-      { name: 'Analytical Thinking', level: 85 },
-      { name: 'Self-Learning', level: 95 },
-      { name: 'Research Ability', level: 85 },
-      { name: 'Time Management', level: 80 },
-      { name: 'Communication', level: 75 },
-    ],
-    accentColor: 'secondary',
-  },
-  {
-    title: 'Language Skills',
-    icon: Globe,
-    skills: [
-      { name: 'Bangla (Native)', level: 100 },
-      { name: 'English (Professional)', level: 80 },
-    ],
-    accentColor: 'accent',
   },
 ];
 
-export const SkillsSection = () => {
+const SkillRow = ({ name, level, idx, parent }: any) => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+  const inView = useInView(ref, { once: true, margin: '-50px' });
+  return (
+    <div ref={ref} className="group py-4 border-t border-border/60 first:border-t-0">
+      <div className="flex items-baseline justify-between gap-4 mb-2">
+        <span className="font-display text-lg text-foreground group-hover:text-gradient-primary transition-all">{name}</span>
+        <span className="font-mono text-xs text-muted-foreground">{level}</span>
+      </div>
+      <div className="h-[2px] w-full bg-border/60 overflow-hidden">
+        <motion.div
+          initial={{ width: 0 }}
+          animate={inView ? { width: `${level}%` } : {}}
+          transition={{ duration: 1.2, delay: idx * 0.06, ease: [0.22, 1, 0.36, 1] }}
+          className="h-full bg-gradient-primary"
+        />
+      </div>
+    </div>
+  );
+};
 
+export const SkillsSection = () => {
   return (
     <section id="skills" className="section-padding relative overflow-hidden">
-      {/* Background pattern */}
-      <div className="absolute inset-0 opacity-[0.015]"
-        style={{
-          backgroundImage: `radial-gradient(hsl(220 90% 60%) 1px, transparent 1px)`,
-          backgroundSize: '40px 40px'
-        }}
+      <motion.div
+        className="absolute -top-40 right-0 w-[500px] h-[500px] rounded-full blur-[180px] opacity-20"
+        style={{ background: 'hsl(var(--secondary) / 0.4)' }}
+        animate={{ x: [0, -40, 0] }}
+        transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut' }}
       />
-      
-      {/* Gradient orbs */}
-      <motion.div 
-        className="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full blur-[150px] opacity-20"
-        style={{ background: 'hsl(320 80% 55% / 0.3)' }}
-        animate={{ y: [0, -30, 0] }}
-        transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-      />
-      
-      <div className="section-container relative" ref={ref}>
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-        >
-          {/* Section Header */}
-          <div className="mb-16 text-center">
-            <motion.span 
-              className="inline-flex items-center gap-2 font-mono text-sm text-primary mb-4 px-4 py-2 rounded-full bg-primary/10 border border-primary/20"
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={isInView ? { opacity: 1, scale: 1 } : {}}
-              transition={{ delay: 0.2 }}
-            >
-              <Sparkles size={14} />
-              // Skills
-            </motion.span>
-            <h2 className="text-3xl md:text-5xl font-bold">
-              <span className="text-foreground">Expertise & </span>
-              <span className="text-gradient-primary">Abilities</span>
-            </h2>
-          </div>
 
-          {/* Skills Grid */}
-          <div className="grid lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {skillCategories.map((category, categoryIndex) => (
-              <motion.div
-                key={category.title}
-                initial={{ opacity: 0, y: 40 }}
-                animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: categoryIndex * 0.15 }}
-                className="group relative bg-card rounded-2xl p-6 border border-border hover:border-primary/30 transition-all duration-500 hover-glow card-glow"
-              >
-                {/* Gradient top border */}
-                <div className="absolute top-0 left-4 right-4 h-px bg-gradient-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                
-                {/* Header */}
-                <div className="flex items-center gap-3 mb-6 pb-4 border-b border-border">
-                  <motion.div 
-                    className={`p-2.5 rounded-xl bg-${category.accentColor}/10 border border-${category.accentColor}/20`}
-                    whileHover={{ scale: 1.1, rotate: 5 }}
-                    transition={{ type: "spring", stiffness: 300 }}
-                  >
-                    <category.icon size={20} className={`text-${category.accentColor}`} />
-                  </motion.div>
-                  <h3 className="font-semibold text-foreground">
-                    {category.title}
-                  </h3>
-                </div>
-                
-                {/* Skills list with progress */}
-                <div className="space-y-4">
-                  {category.skills.map((skill, skillIndex) => (
-                    <motion.div
-                      key={skill.name}
-                      initial={{ opacity: 0, x: -10 }}
-                      animate={isInView ? { opacity: 1, x: 0 } : {}}
-                      transition={{ duration: 0.3, delay: categoryIndex * 0.15 + skillIndex * 0.05 }}
-                      className="space-y-2"
-                    >
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm text-muted-foreground">{skill.name}</span>
-                        <span className="text-xs font-mono text-primary">{skill.level}%</span>
-                      </div>
-                      <div className="h-1.5 bg-muted rounded-full overflow-hidden">
-                        <motion.div
-                          initial={{ width: 0 }}
-                          animate={isInView ? { width: `${skill.level}%` } : {}}
-                          transition={{ duration: 1, delay: categoryIndex * 0.15 + skillIndex * 0.1, ease: "easeOut" }}
-                          className="h-full bg-gradient-primary rounded-full"
-                        />
-                      </div>
-                    </motion.div>
-                  ))}
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </motion.div>
+      <div className="section-container relative">
+        <SectionHeader
+          number="02"
+          kicker="Capabilities"
+          title={<>An <span className="italic font-light text-gradient-primary">honest</span> map of the toolkit.</>}
+          description="Levels are self-assessed and updated as I ship. No vanity, no inflation."
+        />
+
+        <div className="grid lg:grid-cols-3 gap-8 lg:gap-10">
+          {groups.map((g, gi) => (
+            <motion.div
+              key={g.label}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-100px' }}
+              transition={{ duration: 0.6, delay: gi * 0.1 }}
+              className="editorial-card p-7"
+            >
+              <div className="flex items-baseline justify-between mb-6">
+                <h3 className="font-display text-2xl text-foreground">{g.label}</h3>
+                <span className="font-mono text-[10px] tracking-[0.2em] text-primary">0{gi + 1}</span>
+              </div>
+              <div>
+                {g.items.map((s, i) => (
+                  <SkillRow key={s.name} {...s} idx={i} parent={gi} />
+                ))}
+              </div>
+            </motion.div>
+          ))}
+        </div>
       </div>
     </section>
   );
