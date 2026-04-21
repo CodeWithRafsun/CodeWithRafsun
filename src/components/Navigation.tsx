@@ -107,13 +107,13 @@ export const Navigation = () => {
               {isDarkMode ? <Sun size={15} /> : <Moon size={15} />}
             </motion.button>
 
-            <a
-              href="#contact"
+            <button
+              onClick={() => window.dispatchEvent(new Event('open-hire-modal'))}
               className="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-foreground text-background text-sm font-medium hover:opacity-90 transition-opacity"
             >
-              Hire
+              Hire Me
               <ArrowUpRight size={14} />
-            </a>
+            </button>
 
             <button
               onClick={() => setIsMobileMenuOpen((v) => !v)}
