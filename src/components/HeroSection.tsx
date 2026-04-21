@@ -109,13 +109,13 @@ export const HeroSection = () => {
                 View Selected Work
                 <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </a>
-              <a
-                href="#contact"
-                className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-border bg-card/40 backdrop-blur-md text-foreground font-medium text-sm hover:border-primary/40 transition-all"
+              <button
+                onClick={() => window.dispatchEvent(new Event('open-hire-modal'))}
+                className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-border bg-card/40 backdrop-blur-md text-foreground font-medium text-sm hover:border-primary/40 hover:text-primary transition-all"
               >
-                Start a conversation
+                Hire Me
                 <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-              </a>
+              </button>
             </motion.div>
           </motion.div>
 
