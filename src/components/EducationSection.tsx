@@ -3,8 +3,9 @@ import { Sparkles, Code, Brain, Shield } from 'lucide-react';
 import { SectionHeader } from './SectionHeader';
 
 const timeline = [
-  { year: '2023', title: 'SSC', sub: 'Bormi Union High School, Bangladesh', status: 'Completed', current: false },
-  { year: 'Now',  title: 'Diploma / Engineering Path', sub: 'Currently pursuing', status: 'In progress', current: true },
+  { year: '2019', title: 'PSC', sub: 'Bormi Union Government Primary School — Primary School Certificate', status: 'Completed', current: false },
+  { year: '2023 — 2025', title: 'SSC', sub: 'Bormi Union High School — Science Department', status: 'Completed', current: false },
+  { year: '2025 — 2027', title: 'HSC', sub: 'Sreepur Government College — Science Department', status: 'In progress', current: true },
 ];
 
 const selfTaught = [
