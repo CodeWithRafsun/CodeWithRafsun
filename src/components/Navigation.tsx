@@ -63,9 +63,9 @@ export const Navigation = () => {
               </div>
               <div className="absolute -inset-1 rounded-full bg-gradient-primary opacity-30 blur group-hover:opacity-60 transition-opacity" />
             </div>
-            <div className="hidden sm:flex flex-col leading-tight">
-              <span className="font-display text-base text-foreground">Rafsun</span>
-              <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">@codewithrafsun</span>
+            <div className="hidden sm:flex flex-col leading-none">
+              <span className="font-display italic text-2xl tracking-tight bg-gradient-primary bg-clip-text text-transparent">Rafsun</span>
+              <span className="font-mono text-[9px] uppercase tracking-[0.3em] text-muted-foreground mt-1">@codewithrafsun</span>
             </div>
           </a>
 
