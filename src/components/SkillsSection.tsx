@@ -1,31 +1,99 @@
-import { motion, useInView } from 'framer-motion';
+import { motion, useInView, AnimatePresence } from 'framer-motion';
 import { useRef, useState, useEffect } from 'react';
-import { TrendingUp, TrendingDown, Activity } from 'lucide-react';
+import { TrendingUp, TrendingDown, Activity, X, Wrench, Rocket, Sparkles, ChevronRight } from 'lucide-react';
 import { SectionHeader } from './SectionHeader';
+
+type SkillDetail = {
+  tools: string[];
+  projects: { name: string; description: string }[];
+  improving: string[];
+};
 
 type Skill = {
   ticker: string;
   name: string;
   level: number;
-  change: number; // pseudo daily change for stock feel
+  change: number;
   category: 'ENG' | 'AI' | 'SEC';
   note?: string;
+  detail: SkillDetail;
 };
 
 const skills: Skill[] = [
-  { ticker: 'WEB', name: 'Web Development', level: 65, change: +2.4, category: 'ENG', note: 'HTML, CSS, JS, React, TS, Vue' },
-  { ticker: 'API', name: 'API Design', level: 40, change: +1.1, category: 'ENG' },
-  { ticker: 'PY',  name: 'Python', level: 30, change: +0.8, category: 'ENG' },
-  { ticker: 'SBF', name: 'Supabase / Firebase', level: 70, change: +3.2, category: 'ENG' },
-  { ticker: 'GIT', name: 'Git & Version Control', level: 90, change: +0.5, category: 'ENG' },
-  { ticker: 'PRMT', name: 'Prompt Engineering', level: 90, change: +4.1, category: 'AI' },
-  { ticker: 'AINT', name: 'AI Tools Integration', level: 80, change: +3.6, category: 'AI' },
-  { ticker: 'AUTO', name: 'Automation Systems', level: 70, change: +2.2, category: 'AI' },
-  { ticker: 'LLM', name: 'Lovable & LLM Workflows', level: 100, change: +5.8, category: 'AI' },
-  { ticker: 'CYBR', name: 'Cybersecurity Fundamentals', level: 70, change: +1.7, category: 'SEC' },
-  { ticker: 'LNX', name: 'Linux (Kali / Ubuntu)', level: 60, change: -0.4, category: 'SEC' },
-  { ticker: 'CLI', name: 'CLI Tooling', level: 80, change: +1.3, category: 'SEC' },
-  { ticker: 'BASH', name: 'Bash / Shell Scripting', level: 50, change: -0.6, category: 'SEC' },
+  { ticker: 'WEB', name: 'Web Development', level: 65, change: +2.4, category: 'ENG', note: 'HTML, CSS, JS, React, TS, Vue', detail: {
+    tools: ['React', 'TypeScript', 'Vue.js', 'Tailwind CSS', 'Vite', 'HTML5', 'JavaScript ES2024'],
+    projects: [
+      { name: 'Personal Portfolio', description: 'Editorial dark-tech portfolio with animated sections, built in React + Tailwind.' },
+      { name: 'Client Landing Pages', description: 'Responsive marketing pages with motion-driven hero sections.' },
+    ],
+    improving: ['Advanced React patterns (Suspense, Server Components)', 'Vue 3 composition API depth', 'Performance budgeting & Core Web Vitals'],
+  }},
+  { ticker: 'API', name: 'API Design', level: 40, change: +1.1, category: 'ENG', detail: {
+    tools: ['REST', 'Supabase Edge Functions', 'Postman', 'Zod validation'],
+    projects: [{ name: 'Contact Form Backend', description: 'Validated REST endpoint persisting messages with RLS-secured database.' }],
+    improving: ['OpenAPI specifications', 'Rate limiting & auth flows', 'GraphQL fundamentals'],
+  }},
+  { ticker: 'PY', name: 'Python', level: 30, change: +0.8, category: 'ENG', detail: {
+    tools: ['Python 3.12', 'Requests', 'BeautifulSoup', 'pandas (basics)'],
+    projects: [{ name: 'Automation Scripts', description: 'Small CLI tools for file batching and API data pulls.' }],
+    improving: ['FastAPI for backend services', 'Async programming', 'Data processing with pandas'],
+  }},
+  { ticker: 'SBF', name: 'Supabase / Firebase', level: 70, change: +3.2, category: 'ENG', detail: {
+    tools: ['Supabase Auth', 'Postgres + RLS', 'Edge Functions', 'Storage Buckets'],
+    projects: [{ name: 'Portfolio Backend', description: 'Contact messages + dynamic site assets with Row Level Security.' }],
+    improving: ['Realtime subscriptions', 'Database functions & triggers', 'Vector embeddings for AI search'],
+  }},
+  { ticker: 'GIT', name: 'Git & Version Control', level: 90, change: +0.5, category: 'ENG', detail: {
+    tools: ['Git CLI', 'GitHub', 'Conventional commits', 'Branching strategies'],
+    projects: [{ name: 'Open Source Contributions', description: 'PR workflows, code reviews, and issue triaging.' }],
+    improving: ['Advanced rebase workflows', 'Monorepo tooling', 'GitHub Actions CI/CD'],
+  }},
+  { ticker: 'PRMT', name: 'Prompt Engineering', level: 90, change: +4.1, category: 'AI', detail: {
+    tools: ['ChatGPT', 'Claude', 'Gemini', 'Structured output schemas', 'Few-shot patterns'],
+    projects: [
+      { name: 'AI Workflow Templates', description: 'Reusable prompt libraries for content, code, and research.' },
+      { name: 'LLM Persona Tuning', description: 'System prompts for assistants with consistent tone and behavior.' },
+    ],
+    improving: ['Chain-of-thought optimization', 'Multi-agent orchestration', 'Evaluation frameworks'],
+  }},
+  { ticker: 'AINT', name: 'AI Tools Integration', level: 80, change: +3.6, category: 'AI', detail: {
+    tools: ['OpenAI API', 'Lovable AI Gateway', 'Gemini API', 'Streaming responses'],
+    projects: [{ name: 'Embedded Chat Assistants', description: 'Integrated LLM chat into web products with context handling.' }],
+    improving: ['RAG pipelines', 'Function calling at scale', 'Cost optimization strategies'],
+  }},
+  { ticker: 'AUTO', name: 'Automation Systems', level: 70, change: +2.2, category: 'AI', detail: {
+    tools: ['Zapier', 'Make.com', 'n8n', 'Webhooks', 'Cron jobs'],
+    projects: [{ name: 'Content Pipelines', description: 'End-to-end content scheduling and publishing automations.' }],
+    improving: ['Self-hosted n8n workflows', 'Error handling & retries', 'AI-driven decision nodes'],
+  }},
+  { ticker: 'LLM', name: 'Lovable & LLM Workflows', level: 100, change: +5.8, category: 'AI', detail: {
+    tools: ['Lovable.dev', 'Claude / GPT / Gemini', 'Prompt chaining', 'Spec-driven prototyping'],
+    projects: [
+      { name: 'This Portfolio', description: 'Built end-to-end with Lovable using iterative LLM-driven design.' },
+      { name: 'Client MVPs', description: 'Rapid prototypes shipped in days, not weeks.' },
+    ],
+    improving: ['Multi-LLM routing strategies', 'Voice-to-app workflows', 'Teaching LLM-first development'],
+  }},
+  { ticker: 'CYBR', name: 'Cybersecurity Fundamentals', level: 70, change: +1.7, category: 'SEC', detail: {
+    tools: ['OWASP Top 10', 'Burp Suite (basics)', 'Nmap', 'Wireshark'],
+    projects: [{ name: 'CTF Challenges', description: 'Web exploitation and recon practice on TryHackMe / HackTheBox.' }],
+    improving: ['Active Directory attacks', 'Cloud security (AWS/GCP)', 'Secure code review'],
+  }},
+  { ticker: 'LNX', name: 'Linux (Kali / Ubuntu)', level: 60, change: -0.4, category: 'SEC', detail: {
+    tools: ['Kali Linux', 'Ubuntu', 'systemd', 'apt / dpkg', 'SSH'],
+    projects: [{ name: 'Home Lab Setup', description: 'Multi-VM lab for pentest practice and self-hosted services.' }],
+    improving: ['Server hardening', 'Network namespaces', 'Container fundamentals'],
+  }},
+  { ticker: 'CLI', name: 'CLI Tooling', level: 80, change: +1.3, category: 'SEC', detail: {
+    tools: ['zsh', 'tmux', 'fzf', 'ripgrep', 'jq', 'curl'],
+    projects: [{ name: 'Personal dotfiles', description: 'Curated terminal environment optimized for speed and ergonomics.' }],
+    improving: ['Custom CLI tools in Go/Rust', 'Advanced scripting patterns', 'Terminal multiplexing'],
+  }},
+  { ticker: 'BASH', name: 'Bash / Shell Scripting', level: 50, change: -0.6, category: 'SEC', detail: {
+    tools: ['Bash', 'POSIX sh', 'awk', 'sed', 'cron'],
+    projects: [{ name: 'Backup & Deploy Scripts', description: 'Automated routines for backups, syncs, and deploys.' }],
+    improving: ['Robust error handling (set -euo pipefail)', 'Unit testing scripts with bats', 'Portable POSIX patterns'],
+  }},
 ];
 
 const categoryLabel: Record<Skill['category'], string> = {
