@@ -151,19 +151,22 @@ const TickerTape = () => {
   );
 };
 
-const SkillRow = ({ s, idx }: { s: Skill; idx: number }) => {
+const SkillRow = ({ s, idx, onOpen }: { s: Skill; idx: number; onOpen: (s: Skill) => void }) => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-40px' });
   const { path } = buildSparkline(idx * 3 + 1, s.level);
   const up = s.change >= 0;
 
   return (
-    <motion.div
+    <motion.button
       ref={ref}
+      type="button"
+      onClick={() => onOpen(s)}
+      aria-label={`Open details for ${s.name}`}
       initial={{ opacity: 0, y: 14 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.5, delay: idx * 0.04 }}
-      className="group grid grid-cols-12 items-center gap-3 px-4 md:px-6 py-4 border-t border-border/50 hover:bg-primary/[0.03] transition-colors"
+      className="group w-full text-left grid grid-cols-12 items-center gap-3 px-4 md:px-6 py-4 border-t border-border/50 hover:bg-primary/[0.05] focus:bg-primary/[0.05] focus:outline-none focus-visible:ring-1 focus-visible:ring-primary/40 transition-colors cursor-pointer"
     >
       {/* Ticker + name */}
       <div className="col-span-5 md:col-span-4 flex items-center gap-3 min-w-0">
@@ -171,7 +174,10 @@ const SkillRow = ({ s, idx }: { s: Skill; idx: number }) => {
           {s.ticker}
         </span>
         <div className="min-w-0">
-          <div className="font-display text-base md:text-lg text-foreground truncate">{s.name}</div>
+          <div className="font-display text-base md:text-lg text-foreground truncate flex items-center gap-1.5">
+            {s.name}
+            <ChevronRight className="w-3.5 h-3.5 text-muted-foreground opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
+          </div>
           {s.note && <div className="font-mono text-[10px] text-muted-foreground truncate hidden md:block">{s.note}</div>}
         </div>
       </div>
@@ -224,13 +230,141 @@ const SkillRow = ({ s, idx }: { s: Skill; idx: number }) => {
           {up ? '+' : ''}{s.change.toFixed(2)}%
         </span>
       </div>
-    </motion.div>
+    </motion.button>
+  );
+};
+
+const SkillDrawer = ({ skill, onClose }: { skill: Skill | null; onClose: () => void }) => {
+  // ESC to close
+  useEffect(() => {
+    if (!skill) return;
+    const handler = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', handler);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', handler);
+      document.body.style.overflow = '';
+    };
+  }, [skill, onClose]);
+
+  return (
+    <AnimatePresence>
+      {skill && (
+        <>
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.25 }}
+            onClick={onClose}
+            className="fixed inset-0 z-[100] bg-background/70 backdrop-blur-md"
+          />
+          <motion.aside
+            role="dialog"
+            aria-modal="true"
+            aria-label={`${skill.name} details`}
+            initial={{ x: '100%' }}
+            animate={{ x: 0 }}
+            exit={{ x: '100%' }}
+            transition={{ type: 'spring', stiffness: 280, damping: 32 }}
+            className="fixed right-0 top-0 z-[101] h-full w-full sm:w-[460px] md:w-[520px] bg-card border-l border-border shadow-2xl flex flex-col"
+          >
+            {/* Header */}
+            <div className="flex items-start justify-between gap-4 p-5 md:p-6 border-b border-border/60 bg-gradient-to-r from-card to-card/40">
+              <div className="min-w-0">
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="font-mono text-[10px] tracking-widest px-2 py-1 rounded-md bg-muted/60 text-primary border border-primary/20">
+                    {skill.ticker}
+                  </span>
+                  <span className="font-mono text-[10px] tracking-widest uppercase text-muted-foreground">
+                    {categoryLabel[skill.category]}
+                  </span>
+                </div>
+                <h3 className="font-display text-2xl md:text-3xl text-foreground leading-tight">
+                  {skill.name}
+                </h3>
+                <div className="flex items-baseline gap-3 mt-2">
+                  <span className="font-mono text-3xl text-foreground tabular-nums">{skill.level}<span className="text-base text-muted-foreground">%</span></span>
+                  <span className={`font-mono text-xs ${skill.change >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
+                    {skill.change >= 0 ? '▲' : '▼'} {Math.abs(skill.change).toFixed(2)}%
+                  </span>
+                </div>
+              </div>
+              <button
+                onClick={onClose}
+                aria-label="Close details"
+                className="shrink-0 p-2 rounded-lg border border-border hover:border-primary/40 hover:bg-primary/5 transition-colors"
+              >
+                <X className="w-4 h-4 text-foreground" />
+              </button>
+            </div>
+
+            {/* Body */}
+            <div className="flex-1 overflow-y-auto p-5 md:p-6 space-y-8">
+              {/* Tools */}
+              <section>
+                <div className="flex items-center gap-2 mb-3">
+                  <Wrench className="w-4 h-4 text-primary" />
+                  <h4 className="font-mono text-[11px] tracking-widest uppercase text-muted-foreground">Tools & Stack</h4>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {skill.detail.tools.map((t) => (
+                    <span key={t} className="font-mono text-xs px-2.5 py-1 rounded-md bg-muted/40 border border-border text-foreground">
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              </section>
+
+              {/* Projects */}
+              <section>
+                <div className="flex items-center gap-2 mb-3">
+                  <Rocket className="w-4 h-4 text-primary" />
+                  <h4 className="font-mono text-[11px] tracking-widest uppercase text-muted-foreground">Project Examples</h4>
+                </div>
+                <div className="space-y-3">
+                  {skill.detail.projects.map((p) => (
+                    <div key={p.name} className="p-3 rounded-lg border border-border bg-background/40">
+                      <div className="font-display text-base text-foreground">{p.name}</div>
+                      <p className="text-sm text-muted-foreground mt-1 leading-relaxed">{p.description}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+
+              {/* Improving */}
+              <section>
+                <div className="flex items-center gap-2 mb-3">
+                  <Sparkles className="w-4 h-4 text-primary" />
+                  <h4 className="font-mono text-[11px] tracking-widest uppercase text-muted-foreground">Improving Next</h4>
+                </div>
+                <ul className="space-y-2">
+                  {skill.detail.improving.map((i) => (
+                    <li key={i} className="flex items-start gap-2 text-sm text-foreground/90">
+                      <span className="mt-1.5 inline-block w-1 h-1 rounded-full bg-primary shrink-0" />
+                      <span>{i}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            </div>
+
+            {/* Footer */}
+            <div className="p-4 md:p-5 border-t border-border/60 bg-card/40 font-mono text-[10px] tracking-wider text-muted-foreground flex items-center justify-between">
+              <span>RFSN.IDX · {skill.ticker}</span>
+              <span>Press ESC to close</span>
+            </div>
+          </motion.aside>
+        </>
+      )}
+    </AnimatePresence>
   );
 };
 
 export const SkillsSection = () => {
   const [filter, setFilter] = useState<'ALL' | Skill['category']>('ALL');
   const [marketTime, setMarketTime] = useState('');
+  const [activeSkill, setActiveSkill] = useState<Skill | null>(null);
 
   useEffect(() => {
     const tick = () => {
