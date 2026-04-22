@@ -481,7 +481,7 @@ export const SkillsSection = () => {
           {/* Rows */}
           <div>
             {filtered.map((s, i) => (
-              <SkillRow key={s.ticker} s={s} idx={i} />
+              <SkillRow key={s.ticker} s={s} idx={i} onOpen={setActiveSkill} />
             ))}
           </div>
 
@@ -492,6 +492,8 @@ export const SkillsSection = () => {
           </div>
         </motion.div>
       </div>
+
+      <SkillDrawer skill={activeSkill} onClose={() => setActiveSkill(null)} />
     </section>
   );
 };
