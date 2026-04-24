@@ -236,22 +236,3 @@ export const ProjectsSection = () => {
     </section>
   );
 };
-              </div>
-
-              <div className="col-span-12 md:col-span-2 flex md:flex-col md:items-end justify-between md:justify-center gap-3">
-                <span className="font-mono text-xs text-muted-foreground">{p.year}</span>
-                <div className="p-2.5 rounded-full border border-border group-hover:bg-gradient-primary group-hover:border-transparent transition-all">
-                  {p.isGithub ? (
-                    <Github size={14} className="text-foreground group-hover:text-primary-foreground transition-colors" />
-                  ) : (
-                    <ArrowUpRight size={14} className="text-foreground group-hover:text-primary-foreground group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-                  )}
-                </div>
-              </div>
-            </motion.a>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-};
