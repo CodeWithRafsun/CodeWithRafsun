@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Moon, Sun, ArrowUpRight } from 'lucide-react';
+import { useTheme } from '@/hooks/useTheme';
+
 
 const navLinks = [
   { href: '#about', label: 'About', id: 'about', num: '01' },
@@ -14,7 +16,7 @@ const navLinks = [
 export const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isDarkMode, setIsDarkMode] = useState(true);
+  const { isDark: isDarkMode, toggle: toggleTheme } = useTheme();
   const [activeSection, setActiveSection] = useState('');
 
   useEffect(() => {
@@ -38,9 +40,6 @@ export const Navigation = () => {
     return () => observers.forEach((o) => o.disconnect());
   }, []);
 
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', isDarkMode);
-  }, [isDarkMode]);
 
   return (
     <motion.header
@@ -99,11 +98,13 @@ export const Navigation = () => {
           {/* Right cluster */}
           <div className="flex items-center gap-2">
             <motion.button
-              onClick={() => setIsDarkMode((v) => !v)}
+              onClick={toggleTheme}
               className="p-2.5 rounded-full border border-border/60 bg-card/40 backdrop-blur-xl hover:border-primary/40 transition-all"
-              aria-label="Toggle theme"
+              aria-label="Toggle theme (auto-switches by US Eastern time)"
+              title="Auto-switches by US Eastern time. Click to override."
               whileTap={{ scale: 0.9, rotate: 180 }}
             >
+
               {isDarkMode ? <Sun size={15} /> : <Moon size={15} />}
             </motion.button>
 
