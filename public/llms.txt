@@ -1,0 +1,33 @@
+# Mahedi Hasan Rafsun — Portfolio
+
+> Personal portfolio of Mahedi Hasan Rafsun (@codewithrafsun), a student developer from Bangladesh building AI-powered tools, automation systems, and modern web apps.
+
+Mahedi Hasan Rafsun is a web developer and AI tool builder focused on prompt engineering, automation, and cybersecurity. This site is a single-page portfolio covering his work, skills, projects, educational initiative, and contact details.
+
+## Pages
+
+- [Home](/): Hero, about, skills, projects, platforms, education, vision, social links, and contact form.
+
+## Topics
+
+- AI tools and automation
+- Web development (React, TypeScript, Node.js)
+- Prompt engineering
+- Cybersecurity
+- Educational content via the LWMHR initiative
+
+## Projects
+
+- Termux Simplified — termuxsimplified.vercel.app
+- Code With Rafsun (this site) — codesun.lovable.app
+- CWRWSC (screenshot capturer) — cwrwsc.vercel.app
+- Code With Rafsun Blog — codewithrafsun-blog.vercel.app
+- CodeSun-Cli — npm i CodeSun-cli
+- TermPassX
+
+## Links
+
+- GitHub: https://github.com/CodeWithRafsun
+- LinkedIn: https://linkedin.com/in/codewithrafsun
+- Instagram: https://instagram.com/codewithrafsun
+- YouTube: https://youtube.com/@codewithrafsun
