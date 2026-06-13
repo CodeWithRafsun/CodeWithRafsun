@@ -48,34 +48,45 @@
   }
 
   :root:not(.dark) {
-    --background: 30 25% 97%;
-    --foreground: 230 25% 10%;
+    /* Light mode: black + gold on white */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 230 25% 10%;
+    --card: 45 40% 99%;
+    --card-foreground: 0 0% 8%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 230 25% 10%;
+    --popover-foreground: 0 0% 8%;
 
-    --primary: 220 90% 50%;
+    --primary: 42 78% 42%;            /* deep gold */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 320 80% 50%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 38 92% 50%;          /* bright gold */
+    --secondary-foreground: 0 0% 8%;
 
-    --muted: 230 15% 92%;
-    --muted-foreground: 230 12% 38%;
+    --muted: 45 25% 95%;
+    --muted-foreground: 0 0% 32%;
 
-    --accent: 280 75% 55%;
+    --accent: 42 70% 48%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 70% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 230 15% 88%;
-    --input: 230 15% 88%;
-    --ring: 220 90% 50%;
+    --border: 45 20% 88%;
+    --input: 45 20% 88%;
+    --ring: 42 78% 42%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 8%;
+    --sidebar-primary: 42 78% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 38 92% 50%;
+    --sidebar-accent-foreground: 0 0% 8%;
+    --sidebar-border: 45 20% 88%;
+    --sidebar-ring: 42 78% 42%;
   }
+
 }
 
 @layer base {
