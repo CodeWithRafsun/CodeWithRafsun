@@ -64,7 +64,9 @@ export const HeroSection = () => {
             <h1 className="font-display display-xl text-[clamp(3rem,9vw,8.5rem)] text-foreground mb-6">
               <span className="block">Mahedi</span>
               <span className="block italic font-light text-gradient-primary">Hasan Rafsun</span>
+              <span className="sr-only"> — AI Tool Builder & Web Developer</span>
             </h1>
+
 
             <div className="flex flex-wrap items-center gap-3 mb-10 text-lg md:text-xl">
               <span className="text-muted-foreground">A</span>

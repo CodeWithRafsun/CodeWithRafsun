@@ -70,23 +70,27 @@ export const AboutSection = () => {
               className="lg:col-span-5 editorial-card"
             >
               <div className="relative h-44 group">
-                <img src={bannerImg} alt="Cover" className="w-full h-full object-cover" />
+                <img src={bannerImg} alt="Technology themed profile banner" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-card/40 to-transparent" />
-                <label className="absolute top-4 right-4 p-2 rounded-full bg-background/70 backdrop-blur cursor-pointer opacity-0 group-hover:opacity-100 transition-opacity">
+                <label aria-label="Upload new banner image" className="absolute top-4 right-4 p-2 rounded-full bg-background/70 backdrop-blur cursor-pointer opacity-0 group-hover:opacity-100 transition-opacity">
                   <Camera size={14} />
+                  <span className="sr-only">Upload banner image</span>
                   <input type="file" accept="image/*" className="hidden" onChange={(e) => handleUpload(e, 'banner')} disabled={isUploading} />
                 </label>
               </div>
+
 
               <div className="px-6 pb-7 -mt-16 relative">
                 <div className="relative w-28 h-28 group/avatar">
                   <div className="w-28 h-28 rounded-2xl border-4 border-card overflow-hidden shadow-2xl">
                     <img src={profileImg} alt="Mahedi Hasan Rafsun" className="w-full h-full object-cover" />
                   </div>
-                  <label className="absolute -bottom-1 -right-1 p-1.5 rounded-full bg-gradient-primary cursor-pointer opacity-0 group-hover/avatar:opacity-100 transition-opacity shadow-lg">
+                  <label aria-label="Upload new profile photo" className="absolute -bottom-1 -right-1 p-1.5 rounded-full bg-gradient-primary cursor-pointer opacity-0 group-hover/avatar:opacity-100 transition-opacity shadow-lg">
                     <Camera size={12} className="text-primary-foreground" />
+                    <span className="sr-only">Upload profile photo</span>
                     <input type="file" accept="image/*" className="hidden" onChange={(e) => handleUpload(e, 'profile')} disabled={isUploading} />
                   </label>
+
                   <span className="absolute top-1 right-1 w-3 h-3 rounded-full bg-emerald-400 border-2 border-card" />
                 </div>
 
@@ -111,9 +115,10 @@ export const AboutSection = () => {
                 <div className="mt-5 flex flex-wrap gap-2">
                   <button onClick={() => setIsModalOpen(true)}
                     className="group flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-gradient-primary text-primary-foreground text-sm font-medium">
-                    Read more
+                    View full bio
                     <ArrowUpRight size={14} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </button>
+
                   <a href="/resume.pdf" download
                     className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full border border-border text-sm font-medium hover:border-primary/40 transition-colors">
                     <Download size={14} /> CV
