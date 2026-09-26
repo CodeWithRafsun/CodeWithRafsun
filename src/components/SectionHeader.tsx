@@ -19,15 +19,16 @@ export const SectionHeader = ({ number, kicker, title, description, align = 'lef
         transition={{ duration: 0.6 }}
         className={`flex items-center gap-4 mb-6 ${align === 'center' ? 'justify-center' : ''}`}
       >
-        <span className="font-mono text-[11px] tracking-[0.3em] text-primary">— {number}</span>
-        <span className="kicker">{kicker}</span>
+        <span className="font-mono text-xs text-primary">{number}</span>
+        <span className="font-mono text-xs text-muted-foreground">~/{kicker.toLowerCase().replace(/\s+/g, '-')}</span>
+        <span className="h-px flex-1 max-w-[120px] bg-border" />
       </motion.div>
       <motion.h2
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-100px' }}
         transition={{ duration: 0.7, delay: 0.05 }}
-        className="font-display text-[clamp(2.25rem,5.5vw,5rem)] leading-[0.95] text-foreground text-balance"
+        className="font-display text-[clamp(2rem,4.8vw,4rem)] leading-[1] text-foreground text-balance"
       >
         {title}
       </motion.h2>
