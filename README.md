@@ -12,19 +12,21 @@
 <!-- TOP IDENTITY AREA -->
 <div align="center">
 
-$\Large\mathbf{\color{#3D7BFA}{MAHEDI\ HASAN\ RAFSUN}}$  
-$\mathbf{\color{#8B5CF6}{Developer\ •\ Cybersecurity\ •\ AI\ •\ Open\ Source}}$
+  # MAHEDI HASAN RAFSUN
+  ### **Developer • Cybersecurity • AI • Open Source**
+  
+  `@CodeWithRafsun` • **Founder of CodeSun**
 
-`<kbd>CodeWithRafsun</kbd>` &nbsp;•&nbsp; **Founder of CodeSun**
+  <p align="center">
+    <a href="https://github.com/CodeWithRafsun"><img src="https://img.shields.io/badge/Identity-CodeWithRafsun-3D7BFA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Identity"/></a>
+    <a href="https://codesun.org"><img src="https://img.shields.io/badge/Ecosystem-CodeSun-8B5CF6?style=for-the-badge&amp;logo=oracle&amp;logoColor=white" alt="CodeSun Ecosystem"/></a>
+    <a href="https://github.com/codesunorg"><img src="https://img.shields.io/badge/Organization-@codesunorg-A855F7?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="CodeSun Org"/></a>
+    <a href="https://codewithrafsun.vercel.app"><img src="https://img.shields.io/badge/Portfolio-codewithrafsun.vercel.app-6366F1?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
+  </p>
 
-<p align="center">
-  <a href="https://github.com/CodeWithRafsun"><img src="https://img.shields.io/badge/Identity-CodeWithRafsun-3D7BFA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Identity"/></a>
-  <a href="https://codesun.org"><img src="https://img.shields.io/badge/Ecosystem-CodeSun-8B5CF6?style=for-the-badge&amp;logo=oracle&amp;logoColor=white" alt="CodeSun Ecosystem"/></a>
-  <a href="https://github.com/codesunorg"><img src="https://img.shields.io/badge/Organization-@codesunorg-A855F7?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="CodeSun Org"/></a>
-  <a href="https://codewithrafsun.vercel.app"><img src="https://img.shields.io/badge/Portfolio-codewithrafsun.vercel.app-6366F1?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
-</p>
-
-> 💬 *"I build secure web experiences, developer tools and AI-powered systems while exploring the intersection of software engineering, cybersecurity and automation."*
+  <p width="80%">
+    <em>I build secure web experiences, developer tools and AI-powered systems while exploring the intersection of software engineering, cybersecurity and automation.</em>
+  </p>
 
 </div>
 
@@ -36,12 +38,10 @@ $\mathbf{\color{#8B5CF6}{Developer\ •\ Cybersecurity\ •\ AI\ •\ Open\ Sour
 
 <table width="100%">
   <tr>
-    <td align="center" style="background: linear-gradient(135deg, #050816 0%, #0B1020 100%); border: 1.5px solid #3D7BFA; border-radius: 12px; padding: 20px;">
-      $\small\mathbf{\color{#3D7BFA}{❖\ VISUAL\ PHILOSOPHY\ ❖}}$<br/><br/>
-      $\Large\mathbf{\color{#FFFFFF}{\text{“Success is not about reaching the destination.}}}$<br/>
-      $\Large\mathbf{\color{#A855F7}{\text{It’s about becoming better with every line,}}}$<br/>
-      $\Large\mathbf{\color{#8B5CF6}{\text{every failure, and every step.”}}}$<br/><br/>
-      $\small\mathbf{\color{#64748B}{\text{— Mahedi Hasan Rafsun • Founder of CodeSun}}}$
+    <td align="center" style="background-color: #080B16; border: 1px solid #3D7BFA; border-radius: 8px; padding: 18px;">
+      <font size="2" color="#3D7BFA"><strong>❖ VISUAL PHILOSOPHY ❖</strong></font><br/><br/>
+      <font size="4" color="#FFFFFF"><em>“Success is not about reaching the destination. It’s about becoming better with every line, every failure, and every step.”</em></font><br/><br/>
+      <font size="2" color="#64748B">— <strong>Mahedi Hasan Rafsun</strong></font>
     </td>
   </tr>
 </table>
@@ -52,57 +52,57 @@ $\mathbf{\color{#8B5CF6}{Developer\ •\ Cybersecurity\ •\ AI\ •\ Open\ Sour
 <!-- CODESUN ECOSYSTEM                                                         -->
 <!-- ========================================================================= -->
 
-$\Large\mathbf{\color{#3D7BFA}{☀️\ CodeSun\ Ecosystem}}$
+## ☀️ CodeSun Ecosystem
 
 > **Excellence in Every Line.** • *Founded 2025*  
 > **Official Domain:** [codesun.org](https://codesun.org) | **Mirror:** [codesunorg.vercel.app](https://codesunorg.vercel.app) | **GitHub:** [@codesunorg](https://github.com/codesunorg)
 
 CodeSun is a holistic technology ecosystem focused on modern web applications, security engineering, prompt design, AI automation, open-source productivity software, and digital tools.
 
-```gcode
-                                 CODESUN
-                                    │
-    ┌───────────────────────────────┼───────────────────────────────┐
-    │                               │                               │
-   AI                             TOOLS                         SECURITY
-    │                               │                               │
-┌───┴───┐                       ┌───┴───┐                       ┌───┴───┐
-Prompt  Agents /                SUNT   Renamer /               Web Security
-Workflow MCP                    CLI    Utilities               Linux / Termux
-    │                               │                               │
-   SaaS                        OPEN SOURCE                      WEB APPS
-    │                               │                               │
+```
+                                  CODESUN
+                                     │
+     ┌───────────────────────────────┼───────────────────────────────┐
+     │                               │                               │
+    AI                             TOOLS                         SECURITY
+     │                               │                               │
+ ┌───┴───┐                       ┌───┴───┐                       ┌───┴───┐
+ Prompt  Agents /                SUNT   Renamer /               Web Security
+ Workflow MCP                    CLI    Utilities               Linux / Termux
+     │                               │                               │
+    SaaS                        OPEN SOURCE                      WEB APPS
+     │                               │                               │
 DevSun Builder                  SunGrad / Medkit                 SunSurf Platform
-    │                               │                               │
-AUTOMATION                      DEVELOPERS                       PRIVACY
-    │                               │                               │
- SunBot                         SunNote / EdTech               DARKIME Platform
+     │                               │                               │
+ AUTOMATION                      DEVELOPERS                       PRIVACY
+     │                               │                               │
+  SunBot                         SunNote / EdTech               DARKIME Platform
 ```
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#3D7BFA}{🤖\ AI\ \&\ Automation}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font color="#3D7BFA"><strong>🤖 AI &amp; Automation</strong></font><br/>
       <font size="2" color="#CBD5E1">
-        • <kbd>Prompt Engineering</kbd><br/>
-        • <kbd>MCP Servers &amp; Agents</kbd><br/>
-        • <kbd>Task Automation (SunBot)</kbd>
+        • Prompt Engineering<br/>
+        • MCP Servers &amp; Agents<br/>
+        • Task Automation (SunBot)
       </font>
     </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#8B5CF6}{🛠️\ Tools\ \&\ SaaS}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font color="#8B5CF6"><strong>🛠️ Tools &amp; SaaS</strong></font><br/>
       <font size="2" color="#CBD5E1">
-        • <kbd>Developer Utilities (SUNT)</kbd><br/>
-        • <kbd>Batch Renamer Utilities</kbd><br/>
-        • <kbd>CodeSun Store &amp; Products</kbd>
+        • Developer Utilities (SUNT)<br/>
+        • Batch Renamer Utilities<br/>
+        • CodeSun Store &amp; Products
       </font>
     </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#A855F7}{🛡️\ Security\ \&\ Web}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font color="#A855F7"><strong>🛡️ Security &amp; Web</strong></font><br/>
       <font size="2" color="#CBD5E1">
-        • <kbd>Web App Security &amp; Audits</kbd><br/>
-        • <kbd>DevSun Website Builder</kbd><br/>
-        • <kbd>DARKIME &amp; EdTech Platforms</kbd>
+        • Web App Security &amp; Audits<br/>
+        • DevSun Website Builder<br/>
+        • DARKIME &amp; EdTech Platforms
       </font>
     </td>
   </tr>
@@ -114,11 +114,11 @@ AUTOMATION                      DEVELOPERS                       PRIVACY
 <!-- TECH STACK                                                                -->
 <!-- ========================================================================= -->
 
-$\Large\mathbf{\color{#3D7BFA}{⚡\ Tech\ Stack\ \&\ Capabilities}}$
+## ⚡ Tech Stack &amp; Capabilities
 
 <table width="100%">
   <tr>
-    <td width="22%" valign="top">$\mathbf{\color{#3D7BFA}{Languages}}$</td>
+    <td width="22%" valign="top"><strong>Languages</strong></td>
     <td width="78%">
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
@@ -128,7 +128,7 @@ $\Large\mathbf{\color{#3D7BFA}{⚡\ Tech\ Stack\ \&\ Capabilities}}$
     </td>
   </tr>
   <tr>
-    <td width="22%" valign="top">$\mathbf{\color{#8B5CF6}{Web\ Tech}}$</td>
+    <td width="22%" valign="top"><strong>Web Engineering</strong></td>
     <td width="78%">
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"/>
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3"/>
@@ -138,7 +138,7 @@ $\Large\mathbf{\color{#3D7BFA}{⚡\ Tech\ Stack\ \&\ Capabilities}}$
     </td>
   </tr>
   <tr>
-    <td width="22%" valign="top">$\mathbf{\color{#A855F7}{Cybersecurity}}$</td>
+    <td width="22%" valign="top"><strong>Cybersecurity</strong></td>
     <td width="78%">
       <img src="https://img.shields.io/badge/Web_Security-3D7BFA?style=flat-square&amp;logo=shield&amp;logoColor=white" alt="Web Security"/>
       <img src="https://img.shields.io/badge/Network_Security-8B5CF6?style=flat-square&amp;logo=wireguard&amp;logoColor=white" alt="Network Security"/>
@@ -149,7 +149,7 @@ $\Large\mathbf{\color{#3D7BFA}{⚡\ Tech\ Stack\ \&\ Capabilities}}$
     </td>
   </tr>
   <tr>
-    <td width="22%" valign="top">$\mathbf{\color{#6366F1}{AI\ \&\ Automation}}$</td>
+    <td width="22%" valign="top"><strong>AI &amp; Automation</strong></td>
     <td width="78%">
       <img src="https://img.shields.io/badge/Prompt_Engineering-10A37F?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="Prompt Engineering"/>
       <img src="https://img.shields.io/badge/LLM_APIs-3D7BFA?style=flat-square&amp;logo=meta&amp;logoColor=white" alt="LLM APIs"/>
@@ -159,7 +159,7 @@ $\Large\mathbf{\color{#3D7BFA}{⚡\ Tech\ Stack\ \&\ Capabilities}}$
     </td>
   </tr>
   <tr>
-    <td width="22%" valign="top">$\mathbf{\color{#3D7BFA}{Developer\ Tools}}$</td>
+    <td width="22%" valign="top"><strong>Developer Tools</strong></td>
     <td width="78%">
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
       <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
@@ -177,34 +177,34 @@ $\Large\mathbf{\color{#3D7BFA}{⚡\ Tech\ Stack\ \&\ Capabilities}}$
 <!-- SERVICES                                                                  -->
 <!-- ========================================================================= -->
 
-$\Large\mathbf{\color{#3D7BFA}{🛠️\ Specialized\ Services}}$
+## 🛠️ Specialized Services
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#3D7BFA}{01\ —\ Web\ Development}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font size="3" color="#3D7BFA"><strong>01 — Web Development</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">Modern websites, web applications, dashboards, and responsive digital experiences.</font>
     </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#8B5CF6}{02\ —\ Cybersecurity}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font size="3" color="#8B5CF6"><strong>02 — Cybersecurity</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">Web application security, security awareness, and secure development practices.</font>
     </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#A855F7}{03\ —\ Prompt\ Engineering}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font size="3" color="#A855F7"><strong>03 — Prompt Engineering</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">Advanced prompts, structured contexts, and engineered AI workflows.</font>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#6366F1}{04\ —\ AI\ Integration}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font size="3" color="#6366F1"><strong>04 — AI Integration</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">Connecting AI models, OpenRouter, and custom APIs with practical applications.</font>
     </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#3D7BFA}{05\ —\ AI\ Automation}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font size="3" color="#3D7BFA"><strong>05 — AI Automation</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">Developer, system, and business workflow automation pipelines.</font>
     </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px; border-radius: 8px;">
-      $\mathbf{\color{#8B5CF6}{06\ —\ Developer\ Tools}}$<br/><br/>
+    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
+      <font size="3" color="#8B5CF6"><strong>06 — Developer Tools</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">CLI tools, utilities, automation software, and open-source packages.</font>
     </td>
   </tr>
@@ -216,87 +216,87 @@ $\Large\mathbf{\color{#3D7BFA}{🛠️\ Specialized\ Services}}$
 <!-- FEATURED PROJECTS                                                         -->
 <!-- ========================================================================= -->
 
-$\Large\mathbf{\color{#3D7BFA}{📁\ Featured\ Projects}}$
+## 📁 Featured Projects
 
 <table width="100%">
   <thead>
     <tr style="background-color: #0D1326;">
-      <th align="left">$\mathbf{\color{#3D7BFA}{Project\ Name}}$</th>
-      <th align="left">$\mathbf{\color{#8B5CF6}{Technologies\ /\ Ecosystem}}$</th>
-      <th align="left">$\mathbf{\color{#A855F7}{Description}}$</th>
-      <th align="center">$\mathbf{\color{#6366F1}{Status}}$</th>
+      <th align="left"><font color="#3D7BFA">Project Name</font></th>
+      <th align="left"><font color="#8B5CF6">Technologies / Ecosystem</font></th>
+      <th align="left"><font color="#A855F7">Description</font></th>
+      <th align="center"><font color="#6366F1">Status</font></th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>SunGrad</strong></td>
-      <td>`<kbd>Python</kbd>` `<kbd>yt-dlp</kbd>` `<kbd>Node.js</kbd>`</td>
+      <td><code>Python</code> • <code>yt-dlp</code> • <code>Node.js</code></td>
       <td>Developer-oriented media/download utility ecosystem (formerly CodeSunGrab).</td>
       <td align="center"><img src="https://img.shields.io/badge/OPEN_SOURCE-3D7BFA?style=flat-square" alt="Open Source"/></td>
     </tr>
     <tr>
       <td><strong>DevSun</strong></td>
-      <td>`<kbd>Next.js</kbd>` `<kbd>React</kbd>` `<kbd>Tailwind</kbd>`</td>
+      <td><code>Next.js</code> • <code>React</code> • <code>Tailwind</code></td>
       <td>Website builder concept for landing pages, agencies, SaaS, business, restaurant &amp; hotel sites.</td>
       <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
     </tr>
     <tr>
       <td><strong>CodeSun Medkit</strong></td>
-      <td>`<kbd>Frontend</kbd>` `<kbd>JSON</kbd>` `<kbd>Fuse.js</kbd>`</td>
+      <td><code>Frontend</code> • <code>JSON</code> • <code>Fuse.js</code></td>
       <td>Frontend-based medical reference project using JSON data and Fuse.js search.</td>
       <td align="center"><img src="https://img.shields.io/badge/LIVE-2E7D32?style=flat-square" alt="Live"/></td>
     </tr>
     <tr>
       <td><strong>SUNT</strong></td>
-      <td>`<kbd>Python</kbd>` `<kbd>Node.js</kbd>`</td>
+      <td><code>Python</code> • <code>Node.js</code></td>
       <td>CodeSun Python + Node.js developer utility and tooling project.</td>
       <td align="center"><img src="https://img.shields.io/badge/OPEN_SOURCE-3D7BFA?style=flat-square" alt="Open Source"/></td>
     </tr>
     <tr>
       <td><strong>CodeSun Renamer</strong></td>
-      <td>`<kbd>Python</kbd>`</td>
+      <td><code>Python</code></td>
       <td>Pure Python file renaming and batch organization utility.</td>
       <td align="center"><img src="https://img.shields.io/badge/OPEN_SOURCE-3D7BFA?style=flat-square" alt="Open Source"/></td>
     </tr>
     <tr>
       <td><strong>SunBot</strong></td>
-      <td>`<kbd>Python</kbd>` `<kbd>LLM APIs</kbd>`</td>
+      <td><code>Python</code> • <code>LLM APIs</code></td>
       <td>AI and automation-oriented bot project for workflow tasks.</td>
       <td align="center"><img src="https://img.shields.io/badge/EXPERIMENTAL-D97706?style=flat-square" alt="Experimental"/></td>
     </tr>
     <tr>
       <td><strong>SunBeam</strong></td>
-      <td>`<kbd>TypeScript</kbd>` `<kbd>Node.js</kbd>`</td>
+      <td><code>TypeScript</code> • <code>Node.js</code></td>
       <td>CodeSun ecosystem messaging and integration utility project.</td>
       <td align="center"><img src="https://img.shields.io/badge/IN_DEVELOPMENT-0284C7?style=flat-square" alt="In Development"/></td>
     </tr>
     <tr>
       <td><strong>SunDit</strong></td>
-      <td>`<kbd>Full-Stack</kbd>`</td>
+      <td><code>Full-Stack</code></td>
       <td>CodeSun ecosystem community and discussion platform project.</td>
       <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
     </tr>
     <tr>
       <td><strong>SunNote</strong></td>
-      <td>`<kbd>Web</kbd>` `<kbd>Markdown</kbd>`</td>
+      <td><code>Web</code> • <code>Markdown</code></td>
       <td>Developer productivity and structured note-taking tool.</td>
       <td align="center"><img src="https://img.shields.io/badge/IN_DEVELOPMENT-0284C7?style=flat-square" alt="In Development"/></td>
     </tr>
     <tr>
       <td><strong>SunSurf</strong></td>
-      <td>`<kbd>Web</kbd>` `<kbd>Security</kbd>`</td>
+      <td><code>Web</code> • <code>Security</code></td>
       <td>Web-oriented navigation and privacy utility project.</td>
       <td align="center"><img src="https://img.shields.io/badge/EXPERIMENTAL-D97706?style=flat-square" alt="Experimental"/></td>
     </tr>
     <tr>
       <td><strong>DARKIME</strong></td>
-      <td>`<kbd>Web Platform</kbd>`</td>
+      <td><code>Web Platform</code></td>
       <td>Anime-focused digital platform concept within the CodeSun ecosystem.</td>
       <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
     </tr>
     <tr>
       <td><strong>SunStore</strong></td>
-      <td>`<kbd>Web E-Commerce</kbd>`</td>
+      <td><code>Web E-Commerce</code></td>
       <td>CodeSun ecosystem store concept for products and developer tools.</td>
       <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
     </tr>
@@ -311,31 +311,31 @@ $\Large\mathbf{\color{#3D7BFA}{📁\ Featured\ Projects}}$
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 16px; border-radius: 8px;">
-      $\mathbf{\color{#3D7BFA}{🎯\ CURRENTLY\ BUILDING}}$<br/><br/>
+    <td width="50%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px;">
+      <font size="3" color="#3D7BFA"><strong>🎯 CURRENTLY BUILDING</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">
-        • <kbd>AI-powered developer tools</kbd><br/>
-        • <kbd>AI automation systems &amp; MCP agents</kbd><br/>
-        • <kbd>Cybersecurity &amp; web application safety</kbd><br/>
-        • <kbd>Web application development</kbd><br/>
-        • <kbd>CodeSun software ecosystem</kbd><br/>
-        • <kbd>Open source projects &amp; utilities</kbd><br/>
-        • <kbd>Prompt engineering frameworks</kbd><br/>
-        • <kbd>Developer productivity tools</kbd><br/>
-        • <kbd>Learning advanced AI systems</kbd>
+        • AI-powered developer tools<br/>
+        • AI automation systems &amp; MCP agents<br/>
+        • Cybersecurity &amp; web application safety<br/>
+        • Web application development<br/>
+        • CodeSun software ecosystem<br/>
+        • Open source projects &amp; utilities<br/>
+        • Prompt engineering frameworks<br/>
+        • Developer productivity tools<br/>
+        • Learning advanced AI systems
       </font>
     </td>
-    <td width="50%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 16px; border-radius: 8px;">
-      $\mathbf{\color{#8B5CF6}{🧠\ LEARNING\ \&\ GROWTH}}$<br/><br/>
+    <td width="50%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px;">
+      <font size="3" color="#8B5CF6"><strong>🧠 LEARNING &amp; GROWTH</strong></font><br/><br/>
       <font size="2" color="#CBD5E1">
-        • <kbd>Advanced AI engineering</kbd><br/>
-        • <kbd>Machine Learning fundamentals</kbd><br/>
-        • <kbd>AI automation architectures</kbd><br/>
-        • <kbd>Cybersecurity &amp; penetration concepts</kbd><br/>
-        • <kbd>Full-stack engineering practices</kbd><br/>
-        • <kbd>Software architecture &amp; system design</kbd><br/>
-        • <kbd>Developer tooling creation</kbd><br/>
-        • <kbd>Open-source development methodologies</kbd>
+        • Advanced AI engineering<br/>
+        • Machine Learning fundamentals<br/>
+        • AI automation architectures<br/>
+        • Cybersecurity &amp; penetration concepts<br/>
+        • Full-stack engineering practices<br/>
+        • Software architecture &amp; system design<br/>
+        • Developer tooling creation<br/>
+        • Open-source development methodologies
       </font>
     </td>
   </tr>
@@ -349,9 +349,9 @@ $\Large\mathbf{\color{#3D7BFA}{📁\ Featured\ Projects}}$
 
 <table width="100%">
   <tr>
-    <td align="center" style="background-color: #080B16; border: 1.5px solid #A855F7; padding: 18px; border-radius: 10px;">
-      $\small\mathbf{\color{#A855F7}{🌱\ OPEN\ SOURCE\ PHILOSOPHY}}$<br/><br/>
-      $\Large\mathbf{\color{#FFFFFF}{\text{“I build, experiment, learn and share.”}}}$<br/><br/>
+    <td align="center" style="background-color: #080B16; border: 1px solid #A855F7; padding: 16px; border-radius: 8px;">
+      <font size="3" color="#A855F7"><strong>🌱 OPEN SOURCE PHILOSOPHY</strong></font><br/><br/>
+      <font size="3" color="#FFFFFF"><em>“I build, experiment, learn and share.”</em></font><br/><br/>
       <font size="2" color="#CBD5E1">CodeSun grows through open-source software, developer tools, educational technology, AI experiments, security awareness, and community-oriented technology.</font>
     </td>
   </tr>
@@ -359,55 +359,4 @@ $\Large\mathbf{\color{#3D7BFA}{📁\ Featured\ Projects}}$
 
 <br/>
 
-<!-- ========================================================================= -->
-<!-- GITHUB ACTIVITY & METRICS                                                 -->
-<!-- ========================================================================= -->
-
-$\Large\mathbf{\color{#3D7BFA}{📊\ GitHub\ \&\ Development\ Activity}}$
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CodeWithRafsun&amp;show_icons=true&amp;theme=dark&amp;bg_color=050816&amp;title_color=3D7BFA&amp;text_color=CBD5E1&amp;icon_color=8B5CF6&amp;border_color=1E293B&amp;hide_border=false" alt="CodeWithRafsun GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithRafsun&amp;layout=compact&amp;theme=dark&amp;bg_color=050816&amp;title_color=3D7BFA&amp;text_color=CBD5E1&amp;icon_color=8B5CF6&amp;border_color=1E293B&amp;hide_border=false" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CodeWithRafsun&amp;theme=dark&amp;background=050816&amp;stroke=1E293B&amp;ring=3D7BFA&amp;fire=8B5CF6&amp;currStreakNum=CBD5E1&amp;sideNums=CBD5E1&amp;dates=64748B" alt="GitHub Streak Stats" width="97%" />
-</p>
-
-<br/>
-
-<!-- ========================================================================= -->
-<!-- CONTACT & SOCIAL LINKS                                                    -->
-<!-- ========================================================================= -->
-
-$\Large\mathbf{\color{#3D7BFA}{📬\ Contact\ \&\ Connect}}$
-
-<p align="left">
-  <a href="https://github.com/CodeWithRafsun"><img src="https://img.shields.io/badge/GitHub-CodeWithRafsun-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
-  <a href="https://codesun.org"><img src="https://img.shields.io/badge/CodeSun-codesun.org-3D7BFA?style=for-the-badge&amp;logo=globe&amp;logoColor=white" alt="CodeSun Domain"/></a>
-  <a href="https://codesunorg.vercel.app"><img src="https://img.shields.io/badge/CodeSun_Mirror-codesunorg.vercel.app-8B5CF6?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="CodeSun Vercel"/></a>
-  <a href="https://codewithrafsun.vercel.app"><img src="https://img.shields.io/badge/Portfolio-codewithrafsun.vercel.app-6366F1?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
-  <a href="https://codewithrafsun-blog.vercel.app"><img src="https://img.shields.io/badge/Blog-codewithrafsun--blog.vercel.app-A855F7?style=for-the-badge&amp;logo=hashnode&amp;logoColor=white" alt="Blog"/></a>
-  <a href="https://youtube.com/@CODESUN"><img src="https://img.shields.io/badge/YouTube-CODESUN-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"/></a>
-  <a href="https://bili.im/mkclc"><img src="https://img.shields.io/badge/Bilibili-CodeSun_/_DARKIME-00A1D6?style=for-the-badge&amp;logo=bilibili&amp;logoColor=white" alt="Bilibili"/></a>
-  <a href="mailto:codewithrafsun@gmail.com"><img src="https://img.shields.io/badge/Email-codewithrafsun@gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
-</p>
-
-<br/>
-
-<!-- ========================================================================= -->
-<!-- FOOTER                                                                    -->
-<!-- ========================================================================= -->
-
----
-
-<table width="100%">
-  <tr>
-    <td align="center">
-      $\Large\mathbf{\color{#3D7BFA}{CODE\ SUN}}$<br/>
-      $\small\mathbf{\color{#94A3B8}{\text{Excellence in Every Line.}}}$<br/><br/>
-      <font size="2" color="#64748B">Built with curiosity • Secured with discipline • Powered by code.</font><br/><br/>
-      <font size="1" color="#475569">© 2025–2026 CodeSun / Mahedi Hasan Rafsun</font>
-    </td>
-  </tr>
-</table>
+<!--
