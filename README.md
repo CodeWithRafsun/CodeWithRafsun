@@ -1,362 +1,221 @@
-<!-- ========================================================================= -->
-<!-- MAHEDI HASAN RAFSUN (CodeWithRafsun) | CODESUN IDENTITY PORTFOLIO README  -->
-<!-- ========================================================================= -->
+<!-- ===================================================================== -->
+<!--  MAHEDI HASAN RAFSUN · CODEWITHRAFSUN · CODESUN — PURPLE CYBERPUNK     -->
+<!--  Palette: Violet #7C3AED · Purple #A855F7 · Lilac #C084FC · Void #0B0220 -->
+<!-- ===================================================================== -->
 
-<!-- HERO SCREEN (728x90 ANIMATED TERMINAL BANNER) -->
-<p align="center">
-  <a href="https://github.com/CodeWithRafsun">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=20&amp;duration=2200&amp;pause=1000&amp;color=3D7BFA&amp;center=true&amp;vcenter=true&amp;multiline=false&amp;background=050816&amp;width=728&amp;height=90&amp;lines=MAHEDI+HASAN+RAFSUN;CODESUN;DEVELOPER;CYBERSECURITY+EXPERT;PROMPT+ENGINEER;AI+AUTOMATION+BUILDER;EXCELLENCE+IN+EVERY+LINE." alt="CodeSun Animated Terminal Hero Banner (728x90)" width="728" height="90" />
-  </a>
-</p>
-
-<!-- TOP IDENTITY AREA -->
 <div align="center">
 
-  # MAHEDI HASAN RAFSUN
-  ### **Developer • Cybersecurity • AI • Open Source**
-  
-  `@CodeWithRafsun` • **Founder of CodeSun**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0220,40:6D28D9,75:A855F7,100:C084FC&height=230&section=header&text=CODESUN&fontSize=72&fontColor=E9D5FF&fontAlignY=38&animation=fadeIn&desc=//%20EXCELLENCE%20IN%20EVERY%20LINE&descSize=18&descColor=C084FC&descAlignY=60" width="100%" alt="CodeSun header banner" />
 
-  <p align="center">
-    <a href="https://github.com/CodeWithRafsun"><img src="https://img.shields.io/badge/Identity-CodeWithRafsun-3D7BFA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Identity"/></a>
-    <a href="https://codesun.org"><img src="https://img.shields.io/badge/Ecosystem-CodeSun-8B5CF6?style=for-the-badge&amp;logo=oracle&amp;logoColor=white" alt="CodeSun Ecosystem"/></a>
-    <a href="https://github.com/codesunorg"><img src="https://img.shields.io/badge/Organization-@codesunorg-A855F7?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="CodeSun Org"/></a>
-    <a href="https://codewithrafsun.vercel.app"><img src="https://img.shields.io/badge/Portfolio-codewithrafsun.vercel.app-6366F1?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
-  </p>
+<a href="https://github.com/CodeWithRafsun">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2400&pause=900&color=A855F7&center=true&vCenter=true&width=600&height=50&lines=%3E+MAHEDI+HASAN+RAFSUN;%3E+FOUNDER+%7C+CODESUN;%3E+DEVELOPER+%E2%80%A2+CYBERSECURITY;%3E+PROMPT+ENGINEER;%3E+AI+AUTOMATION+BUILDER;%3E+EXCELLENCE+IN+EVERY+LINE_" alt="Animated terminal intro" />
+</a>
 
-  <p width="80%">
-    <em>I build secure web experiences, developer tools and AI-powered systems while exploring the intersection of software engineering, cybersecurity and automation.</em>
-  </p>
+<br/>
+
+`@CodeWithRafsun` &nbsp;//&nbsp; **Developer • Cybersecurity • AI • Open Source**
+
+<a href="https://github.com/CodeWithRafsun"><img src="https://img.shields.io/badge/IDENTITY-CodeWithRafsun-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0220" alt="GitHub" /></a>
+<a href="https://codesun.org"><img src="https://img.shields.io/badge/ECOSYSTEM-CodeSun-A855F7?style=for-the-badge&logoColor=white&labelColor=0B0220" alt="CodeSun" /></a>
+<a href="https://github.com/codesunorg"><img src="https://img.shields.io/badge/ORG-@codesunorg-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0220" alt="Organization" /></a>
+<a href="https://codewithrafsun.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-vercel.app-C084FC?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B0220" alt="Portfolio" /></a>
+
+<br/><br/>
+
+<em>I build secure web experiences, developer tools and AI-powered systems,<br/>exploring where software engineering, cybersecurity and automation collide.</em>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6D28D9,50:A855F7,100:C084FC&height=2" width="100%" alt="" />
 
-<!-- ========================================================================= -->
-<!-- PHILOSOPHY SECTION                                                         -->
-<!-- ========================================================================= -->
+<div align="center">
 
-<table width="100%">
-  <tr>
-    <td align="center" style="background-color: #080B16; border: 1px solid #3D7BFA; border-radius: 8px; padding: 18px;">
-      <font size="2" color="#3D7BFA"><strong>❖ VISUAL PHILOSOPHY ❖</strong></font><br/><br/>
-      <font size="4" color="#FFFFFF"><em>“Success is not about reaching the destination. It’s about becoming better with every line, every failure, and every step.”</em></font><br/><br/>
-      <font size="2" color="#64748B">— <strong>Mahedi Hasan Rafsun</strong></font>
-    </td>
-  </tr>
-</table>
+### `// VISUAL PHILOSOPHY`
 
-<br/>
+> *“Success is not about reaching the destination.*
+> *It’s about becoming better with every line, every failure, and every step.”*
+>
+> **— Mahedi Hasan Rafsun**
 
-<!-- ========================================================================= -->
-<!-- CODESUN ECOSYSTEM                                                         -->
-<!-- ========================================================================= -->
+</div>
 
-## ☀️ CodeSun Ecosystem
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C084FC,50:A855F7,100:6D28D9&height=2" width="100%" alt="" />
 
-> **Excellence in Every Line.** • *Founded 2025*  
-> **Official Domain:** [codesun.org](https://codesun.org) | **Mirror:** [codesunorg.vercel.app](https://codesunorg.vercel.app) | **GitHub:** [@codesunorg](https://github.com/codesunorg)
+## `CODESUN://ECOSYSTEM`
 
-CodeSun is a holistic technology ecosystem focused on modern web applications, security engineering, prompt design, AI automation, open-source productivity software, and digital tools.
+> **Excellence in Every Line.** · *Founded 2025*
+> [codesun.org](https://codesun.org) · [codesunorg.vercel.app](https://codesunorg.vercel.app) · [@codesunorg](https://github.com/codesunorg)
 
-```
-                                  CODESUN
-                                     │
-     ┌───────────────────────────────┼───────────────────────────────┐
-     │                               │                               │
-    AI                             TOOLS                         SECURITY
-     │                               │                               │
- ┌───┴───┐                       ┌───┴───┐                       ┌───┴───┐
- Prompt  Agents /                SUNT   Renamer /               Web Security
- Workflow MCP                    CLI    Utilities               Linux / Termux
-     │                               │                               │
-    SaaS                        OPEN SOURCE                      WEB APPS
-     │                               │                               │
-DevSun Builder                  SunGrad / Medkit                 SunSurf Platform
-     │                               │                               │
- AUTOMATION                      DEVELOPERS                       PRIVACY
-     │                               │                               │
-  SunBot                         SunNote / EdTech               DARKIME Platform
+CodeSun is a holistic technology ecosystem covering modern web apps, security engineering, prompt design, AI automation, open-source productivity software and digital tools.
+
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1A0B3B','primaryTextColor':'#E9D5FF','primaryBorderColor':'#A855F7','lineColor':'#7C3AED','fontFamily':'monospace'}}}%%
+flowchart TD
+    C(["CODESUN"])
+    C --> AI["AI"]
+    C --> T["TOOLS"]
+    C --> S["SECURITY"]
+    AI --> A1["Prompt Workflows"]
+    AI --> A2["Agents / MCP"]
+    AI --> A3["SunBot"]
+    T --> T1["SUNT CLI"]
+    T --> T2["Renamer / Utilities"]
+    T --> T3["SunGrad · SunNote"]
+    S --> S1["Web Security"]
+    S --> S2["Linux / Termux"]
+    S --> S3["SunSurf · DARKIME"]
+    style C fill:#0B0220,stroke:#C084FC,stroke-width:3px,color:#E9D5FF
+    style AI fill:#1A0B3B,stroke:#A855F7,color:#E9D5FF
+    style T fill:#1A0B3B,stroke:#8B5CF6,color:#E9D5FF
+    style S fill:#1A0B3B,stroke:#C084FC,color:#E9D5FF
 ```
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font color="#3D7BFA"><strong>🤖 AI &amp; Automation</strong></font><br/>
-      <font size="2" color="#CBD5E1">
-        • Prompt Engineering<br/>
-        • MCP Servers &amp; Agents<br/>
-        • Task Automation (SunBot)
-      </font>
-    </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font color="#8B5CF6"><strong>🛠️ Tools &amp; SaaS</strong></font><br/>
-      <font size="2" color="#CBD5E1">
-        • Developer Utilities (SUNT)<br/>
-        • Batch Renamer Utilities<br/>
-        • CodeSun Store &amp; Products
-      </font>
-    </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font color="#A855F7"><strong>🛡️ Security &amp; Web</strong></font><br/>
-      <font size="2" color="#CBD5E1">
-        • Web App Security &amp; Audits<br/>
-        • DevSun Website Builder<br/>
-        • DARKIME &amp; EdTech Platforms
-      </font>
-    </td>
-  </tr>
-</table>
+| **AI & Automation** | **Tools & SaaS** | **Security & Web** |
+| :--- | :--- | :--- |
+| Prompt Engineering | Developer Utilities (SUNT) | Web App Security & Audits |
+| MCP Servers & Agents | Batch Renamer Utilities | DevSun Website Builder |
+| Task Automation (SunBot) | CodeSun Store & Products | DARKIME & EdTech Platforms |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6D28D9,50:A855F7,100:C084FC&height=2" width="100%" alt="" />
+
+## `TECH://STACK`
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white&labelColor=0B0220" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-7C3AED?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0B0220" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-7C3AED?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0B0220" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Java-7C3AED?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0B0220" alt="Java" />
+<img src="https://img.shields.io/badge/Bash-7C3AED?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0B0220" alt="Bash" />
+
+**Web Engineering**<br/>
+<img src="https://img.shields.io/badge/HTML5-A855F7?style=for-the-badge&logo=html5&logoColor=white&labelColor=0B0220" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-A855F7?style=for-the-badge&logo=css3&logoColor=white&labelColor=0B0220" alt="CSS3" />
+<img src="https://img.shields.io/badge/React-A855F7?style=for-the-badge&logo=react&logoColor=white&labelColor=0B0220" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-A855F7?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0B0220" alt="Next.js" />
+<img src="https://img.shields.io/badge/Node.js-A855F7?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0B0220" alt="Node.js" />
+
+**Cybersecurity**<br/>
+<img src="https://img.shields.io/badge/Web_Security-6D28D9?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0B0220" alt="Web Security" />
+<img src="https://img.shields.io/badge/Network_Security-6D28D9?style=for-the-badge&logo=wireguard&logoColor=white&labelColor=0B0220" alt="Network Security" />
+<img src="https://img.shields.io/badge/Linux-6D28D9?style=for-the-badge&logo=linux&logoColor=white&labelColor=0B0220" alt="Linux" />
+<img src="https://img.shields.io/badge/Termux-6D28D9?style=for-the-badge&logo=termux&logoColor=white&labelColor=0B0220" alt="Termux" />
+<img src="https://img.shields.io/badge/OWASP-6D28D9?style=for-the-badge&logo=owasp&logoColor=white&labelColor=0B0220" alt="OWASP" />
+<img src="https://img.shields.io/badge/Security_Testing-6D28D9?style=for-the-badge&logo=securityscorecard&logoColor=white&labelColor=0B0220" alt="Security Testing" />
+
+**AI & Automation**<br/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-C084FC?style=for-the-badge&logo=openai&logoColor=white&labelColor=0B0220" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/LLM_APIs-C084FC?style=for-the-badge&logo=meta&logoColor=white&labelColor=0B0220" alt="LLM APIs" />
+<img src="https://img.shields.io/badge/AI_Automation-C084FC?style=for-the-badge&logo=probot&logoColor=white&labelColor=0B0220" alt="AI Automation" />
+<img src="https://img.shields.io/badge/OpenRouter-C084FC?style=for-the-badge&labelColor=0B0220" alt="OpenRouter" />
+<img src="https://img.shields.io/badge/AI_Agents-C084FC?style=for-the-badge&labelColor=0B0220" alt="AI Agents" />
+
+**Developer Tools**<br/>
+<img src="https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=white&labelColor=0B0220" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0220" alt="GitHub" />
+<img src="https://img.shields.io/badge/npm-8B5CF6?style=for-the-badge&logo=npm&logoColor=white&labelColor=0B0220" alt="npm" />
+<img src="https://img.shields.io/badge/Vercel-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B0220" alt="Vercel" />
+<img src="https://img.shields.io/badge/Appwrite-8B5CF6?style=for-the-badge&logo=appwrite&logoColor=white&labelColor=0B0220" alt="Appwrite" />
+<img src="https://img.shields.io/badge/Supabase-8B5CF6?style=for-the-badge&logo=supabase&logoColor=white&labelColor=0B0220" alt="Supabase" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C084FC,50:A855F7,100:6D28D9&height=2" width="100%" alt="" />
+
+## `SERVICES://SPECIALIZED`
+
+| # | Service | What I deliver |
+| :-: | :--- | :--- |
+| `01` | **Web Development** | Modern websites, web apps, dashboards and responsive digital experiences |
+| `02` | **Cybersecurity** | Web app security, security awareness and secure development practices |
+| `03` | **Prompt Engineering** | Advanced prompts, structured contexts and engineered AI workflows |
+| `04` | **AI Integration** | Connecting AI models, OpenRouter and custom APIs into practical apps |
+| `05` | **AI Automation** | Developer, system and business workflow automation pipelines |
+| `06` | **Developer Tools** | CLI tools, utilities, automation software and open-source packages |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6D28D9,50:A855F7,100:C084FC&height=2" width="100%" alt="" />
+
+## `PROJECTS://FEATURED`
+
+| Project | Stack | Status |
+| :--- | :--- | :---: |
+| **SunGrad**<br/><sub>Media/download utility ecosystem (formerly CodeSunGrab)</sub> | `Python` `yt-dlp` `Node.js` | ![Open Source](https://img.shields.io/badge/OPEN_SOURCE-7C3AED?style=flat-square) |
+| **DevSun**<br/><sub>Website builder for landing pages, agencies, SaaS, business, restaurant & hotel sites</sub> | `Next.js` `React` `Tailwind` | ![Concept](https://img.shields.io/badge/CONCEPT-4C1D95?style=flat-square) |
+| **CodeSun Medkit**<br/><sub>Frontend medical reference with JSON data and Fuse.js search</sub> | `Frontend` `JSON` `Fuse.js` | ![Live](https://img.shields.io/badge/LIVE-C084FC?style=flat-square&labelColor=0B0220) |
+| **SUNT**<br/><sub>Python + Node.js developer utility and tooling project</sub> | `Python` `Node.js` | ![Open Source](https://img.shields.io/badge/OPEN_SOURCE-7C3AED?style=flat-square) |
+| **CodeSun Renamer**<br/><sub>Pure Python file renaming and batch organization utility</sub> | `Python` | ![Open Source](https://img.shields.io/badge/OPEN_SOURCE-7C3AED?style=flat-square) |
+| **SunBot**<br/><sub>AI and automation bot for workflow tasks</sub> | `Python` `LLM APIs` | ![Experimental](https://img.shields.io/badge/EXPERIMENTAL-A855F7?style=flat-square) |
+| **SunBeam**<br/><sub>Messaging and integration utility for the ecosystem</sub> | `TypeScript` `Node.js` | ![In Development](https://img.shields.io/badge/IN_DEV-8B5CF6?style=flat-square) |
+| **SunDit**<br/><sub>Community and discussion platform</sub> | `Full-Stack` | ![Concept](https://img.shields.io/badge/CONCEPT-4C1D95?style=flat-square) |
+| **SunNote**<br/><sub>Developer productivity and structured note-taking tool</sub> | `Web` `Markdown` | ![In Development](https://img.shields.io/badge/IN_DEV-8B5CF6?style=flat-square) |
+| **SunSurf**<br/><sub>Web navigation and privacy utility</sub> | `Web` `Security` | ![Experimental](https://img.shields.io/badge/EXPERIMENTAL-A855F7?style=flat-square) |
+| **DARKIME**<br/><sub>Anime-focused digital platform concept</sub> | `Web Platform` | ![Concept](https://img.shields.io/badge/CONCEPT-4C1D95?style=flat-square) |
+| **SunStore**<br/><sub>Store concept for products and developer tools</sub> | `Web E-Commerce` | ![Concept](https://img.shields.io/badge/CONCEPT-4C1D95?style=flat-square) |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C084FC,50:A855F7,100:6D28D9&height=2" width="100%" alt="" />
+
+## `STATUS://NOW`
+
+<details open>
+<summary><b>Currently Building</b></summary>
 
 <br/>
 
-<!-- ========================================================================= -->
-<!-- TECH STACK                                                                -->
-<!-- ========================================================================= -->
+- AI-powered developer tools
+- AI automation systems & MCP agents
+- Cybersecurity & web application safety
+- Web application development
+- CodeSun software ecosystem
+- Open-source projects & utilities
+- Prompt engineering frameworks
+- Developer productivity tools
 
-## ⚡ Tech Stack &amp; Capabilities
+</details>
 
-<table width="100%">
-  <tr>
-    <td width="22%" valign="top"><strong>Languages</strong></td>
-    <td width="78%">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java"/>
-      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnu-bash&amp;logoColor=white" alt="Bash"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="top"><strong>Web Engineering</strong></td>
-    <td width="78%">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"/>
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3"/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React"/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="top"><strong>Cybersecurity</strong></td>
-    <td width="78%">
-      <img src="https://img.shields.io/badge/Web_Security-3D7BFA?style=flat-square&amp;logo=shield&amp;logoColor=white" alt="Web Security"/>
-      <img src="https://img.shields.io/badge/Network_Security-8B5CF6?style=flat-square&amp;logo=wireguard&amp;logoColor=white" alt="Network Security"/>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux"/>
-      <img src="https://img.shields.io/badge/Termux-000000?style=flat-square&amp;logo=terminal&amp;logoColor=white" alt="Termux"/>
-      <img src="https://img.shields.io/badge/OWASP_Concepts-00599C?style=flat-square&amp;logo=owasp&amp;logoColor=white" alt="OWASP"/>
-      <img src="https://img.shields.io/badge/Security_Testing-A855F7?style=flat-square&amp;logo=securityscorecard&amp;logoColor=white" alt="Security Testing"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="top"><strong>AI &amp; Automation</strong></td>
-    <td width="78%">
-      <img src="https://img.shields.io/badge/Prompt_Engineering-10A37F?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="Prompt Engineering"/>
-      <img src="https://img.shields.io/badge/LLM_APIs-3D7BFA?style=flat-square&amp;logo=meta&amp;logoColor=white" alt="LLM APIs"/>
-      <img src="https://img.shields.io/badge/AI_Automation-6366F1?style=flat-square&amp;logo=probot&amp;logoColor=white" alt="AI Automation"/>
-      <img src="https://img.shields.io/badge/OpenRouter-000000?style=flat-square&amp;logo=router&amp;logoColor=white" alt="OpenRouter"/>
-      <img src="https://img.shields.io/badge/AI_Agents-8B5CF6?style=flat-square&amp;logo=bot&amp;logoColor=white" alt="AI Agents"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="top"><strong>Developer Tools</strong></td>
-    <td width="78%">
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
-      <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&amp;logo=npm&amp;logoColor=white" alt="npm"/>
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel"/>
-      <img src="https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&amp;logo=appwrite&amp;logoColor=white" alt="Appwrite"/>
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase"/>
-    </td>
-  </tr>
-</table>
+<details open>
+<summary><b>Learning & Growth</b></summary>
 
 <br/>
 
-<!-- ========================================================================= -->
-<!-- SERVICES                                                                  -->
-<!-- ========================================================================= -->
+- Advanced AI engineering & Machine Learning fundamentals
+- AI automation architectures
+- Cybersecurity & penetration concepts
+- Full-stack engineering practices
+- Software architecture & system design
+- Developer tooling creation
+- Open-source development methodologies
 
-## 🛠️ Specialized Services
+</details>
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font size="3" color="#3D7BFA"><strong>01 — Web Development</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">Modern websites, web applications, dashboards, and responsive digital experiences.</font>
-    </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font size="3" color="#8B5CF6"><strong>02 — Cybersecurity</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">Web application security, security awareness, and secure development practices.</font>
-    </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font size="3" color="#A855F7"><strong>03 — Prompt Engineering</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">Advanced prompts, structured contexts, and engineered AI workflows.</font>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font size="3" color="#6366F1"><strong>04 — AI Integration</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">Connecting AI models, OpenRouter, and custom APIs with practical applications.</font>
-    </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font size="3" color="#3D7BFA"><strong>05 — AI Automation</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">Developer, system, and business workflow automation pipelines.</font>
-    </td>
-    <td width="33%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 12px; border-radius: 6px;">
-      <font size="3" color="#8B5CF6"><strong>06 — Developer Tools</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">CLI tools, utilities, automation software, and open-source packages.</font>
-    </td>
-  </tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6D28D9,50:A855F7,100:C084FC&height=2" width="100%" alt="" />
+
+## `STATS://GITHUB`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=CodeWithRafsun&show_icons=true&hide_border=true&bg_color=0B0220&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=7C3AED" width="48%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithRafsun&layout=compact&hide_border=true&bg_color=0B0220&title_color=C084FC&text_color=E9D5FF" width="48%" alt="Top languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CodeWithRafsun&bg_color=0B0220&color=C084FC&line=7C3AED&point=E9D5FF&area=true&area_color=7C3AED&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C084FC,50:A855F7,100:6D28D9&height=2" width="100%" alt="" />
+
+<div align="center">
+
+### `OPEN SOURCE PHILOSOPHY`
+
+> *“I build, experiment, learn and share.”*
+
+CodeSun grows through open-source software, developer tools, educational technology,<br/>AI experiments, security awareness and community-oriented technology.
 
 <br/>
 
-<!-- ========================================================================= -->
-<!-- FEATURED PROJECTS                                                         -->
-<!-- ========================================================================= -->
+<a href="https://github.com/CodeWithRafsun"><img src="https://img.shields.io/badge/FOLLOW-CodeWithRafsun-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0220" alt="Follow" /></a>
+<a href="https://codesun.org"><img src="https://img.shields.io/badge/VISIT-codesun.org-A855F7?style=for-the-badge&logoColor=white&labelColor=0B0220" alt="Visit CodeSun" /></a>
 
-## 📁 Featured Projects
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0220,40:6D28D9,75:A855F7,100:C084FC&height=120&section=footer" width="100%" alt="footer" />
 
-<table width="100%">
-  <thead>
-    <tr style="background-color: #0D1326;">
-      <th align="left"><font color="#3D7BFA">Project Name</font></th>
-      <th align="left"><font color="#8B5CF6">Technologies / Ecosystem</font></th>
-      <th align="left"><font color="#A855F7">Description</font></th>
-      <th align="center"><font color="#6366F1">Status</font></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>SunGrad</strong></td>
-      <td><code>Python</code> • <code>yt-dlp</code> • <code>Node.js</code></td>
-      <td>Developer-oriented media/download utility ecosystem (formerly CodeSunGrab).</td>
-      <td align="center"><img src="https://img.shields.io/badge/OPEN_SOURCE-3D7BFA?style=flat-square" alt="Open Source"/></td>
-    </tr>
-    <tr>
-      <td><strong>DevSun</strong></td>
-      <td><code>Next.js</code> • <code>React</code> • <code>Tailwind</code></td>
-      <td>Website builder concept for landing pages, agencies, SaaS, business, restaurant &amp; hotel sites.</td>
-      <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
-    </tr>
-    <tr>
-      <td><strong>CodeSun Medkit</strong></td>
-      <td><code>Frontend</code> • <code>JSON</code> • <code>Fuse.js</code></td>
-      <td>Frontend-based medical reference project using JSON data and Fuse.js search.</td>
-      <td align="center"><img src="https://img.shields.io/badge/LIVE-2E7D32?style=flat-square" alt="Live"/></td>
-    </tr>
-    <tr>
-      <td><strong>SUNT</strong></td>
-      <td><code>Python</code> • <code>Node.js</code></td>
-      <td>CodeSun Python + Node.js developer utility and tooling project.</td>
-      <td align="center"><img src="https://img.shields.io/badge/OPEN_SOURCE-3D7BFA?style=flat-square" alt="Open Source"/></td>
-    </tr>
-    <tr>
-      <td><strong>CodeSun Renamer</strong></td>
-      <td><code>Python</code></td>
-      <td>Pure Python file renaming and batch organization utility.</td>
-      <td align="center"><img src="https://img.shields.io/badge/OPEN_SOURCE-3D7BFA?style=flat-square" alt="Open Source"/></td>
-    </tr>
-    <tr>
-      <td><strong>SunBot</strong></td>
-      <td><code>Python</code> • <code>LLM APIs</code></td>
-      <td>AI and automation-oriented bot project for workflow tasks.</td>
-      <td align="center"><img src="https://img.shields.io/badge/EXPERIMENTAL-D97706?style=flat-square" alt="Experimental"/></td>
-    </tr>
-    <tr>
-      <td><strong>SunBeam</strong></td>
-      <td><code>TypeScript</code> • <code>Node.js</code></td>
-      <td>CodeSun ecosystem messaging and integration utility project.</td>
-      <td align="center"><img src="https://img.shields.io/badge/IN_DEVELOPMENT-0284C7?style=flat-square" alt="In Development"/></td>
-    </tr>
-    <tr>
-      <td><strong>SunDit</strong></td>
-      <td><code>Full-Stack</code></td>
-      <td>CodeSun ecosystem community and discussion platform project.</td>
-      <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
-    </tr>
-    <tr>
-      <td><strong>SunNote</strong></td>
-      <td><code>Web</code> • <code>Markdown</code></td>
-      <td>Developer productivity and structured note-taking tool.</td>
-      <td align="center"><img src="https://img.shields.io/badge/IN_DEVELOPMENT-0284C7?style=flat-square" alt="In Development"/></td>
-    </tr>
-    <tr>
-      <td><strong>SunSurf</strong></td>
-      <td><code>Web</code> • <code>Security</code></td>
-      <td>Web-oriented navigation and privacy utility project.</td>
-      <td align="center"><img src="https://img.shields.io/badge/EXPERIMENTAL-D97706?style=flat-square" alt="Experimental"/></td>
-    </tr>
-    <tr>
-      <td><strong>DARKIME</strong></td>
-      <td><code>Web Platform</code></td>
-      <td>Anime-focused digital platform concept within the CodeSun ecosystem.</td>
-      <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
-    </tr>
-    <tr>
-      <td><strong>SunStore</strong></td>
-      <td><code>Web E-Commerce</code></td>
-      <td>CodeSun ecosystem store concept for products and developer tools.</td>
-      <td align="center"><img src="https://img.shields.io/badge/CONCEPT-8B5CF6?style=flat-square" alt="Concept"/></td>
-    </tr>
-  </tbody>
-</table>
-
-<br/>
-
-<!-- ========================================================================= -->
-<!-- CURRENT FOCUS & LEARNING                                                  -->
-<!-- ========================================================================= -->
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px;">
-      <font size="3" color="#3D7BFA"><strong>🎯 CURRENTLY BUILDING</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">
-        • AI-powered developer tools<br/>
-        • AI automation systems &amp; MCP agents<br/>
-        • Cybersecurity &amp; web application safety<br/>
-        • Web application development<br/>
-        • CodeSun software ecosystem<br/>
-        • Open source projects &amp; utilities<br/>
-        • Prompt engineering frameworks<br/>
-        • Developer productivity tools<br/>
-        • Learning advanced AI systems
-      </font>
-    </td>
-    <td width="50%" valign="top" style="background-color: #080B16; border: 1px solid #1E293B; padding: 14px;">
-      <font size="3" color="#8B5CF6"><strong>🧠 LEARNING &amp; GROWTH</strong></font><br/><br/>
-      <font size="2" color="#CBD5E1">
-        • Advanced AI engineering<br/>
-        • Machine Learning fundamentals<br/>
-        • AI automation architectures<br/>
-        • Cybersecurity &amp; penetration concepts<br/>
-        • Full-stack engineering practices<br/>
-        • Software architecture &amp; system design<br/>
-        • Developer tooling creation<br/>
-        • Open-source development methodologies
-      </font>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ========================================================================= -->
-<!-- OPEN SOURCE PHILOSOPHY                                                    -->
-<!-- ========================================================================= -->
-
-<table width="100%">
-  <tr>
-    <td align="center" style="background-color: #080B16; border: 1px solid #A855F7; padding: 16px; border-radius: 8px;">
-      <font size="3" color="#A855F7"><strong>🌱 OPEN SOURCE PHILOSOPHY</strong></font><br/><br/>
-      <font size="3" color="#FFFFFF"><em>“I build, experiment, learn and share.”</em></font><br/><br/>
-      <font size="2" color="#CBD5E1">CodeSun grows through open-source software, developer tools, educational technology, AI experiments, security awareness, and community-oriented technology.</font>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!--
+</div>
